@@ -1,0 +1,20 @@
+{"item": 41, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Instrument purchase for an analytical mass spectrometry core; no AI and no listed lab-based method."}
+{"item": 42, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops a novel boosting algorithm and transfer-learning method for readmission risk prediction, which is machine learning."}
+{"item": 43, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organ_chip", "ipsc"], "reason": "Microfluidic perfused vascularized islet micro-organ platform built with hiPSC-derived beta cells, vasculature and stromal cells."}
+{"item": 44, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Biochemistry, host cell lines and a mouse infection model; no AI and no listed lab-based method."}
+{"item": 45, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Ordinary 2D cell culture on substrates plus zebrafish fin regeneration; no AI and no listed lab-based method."}
+{"item": 46, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Aim 3 uses patient-specific iPSCs differentiated in vitro and exposed to dioxin, alongside mouse work."}
+{"item": 47, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Chemical quantification and structural study of colibactin-DNA adducts; no AI and no listed lab-based method."}
+{"item": 48, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cohort epidemiology with 'advanced statistical methods'; no machine learning named and no lab work."}
+{"item": 49, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned natural language processing of unstructured records and machine learning to identify risk factors."}
+{"item": 50, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops deep learning decoders for prosthetic control from implanted EMG in monkeys and humans."}
+{"item": 51, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Gait analysis, musculoskeletal modeling and MRI in patients; no AI and no listed lab-based method."}
+{"item": 52, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organ_chip"], "reason": "Aim 2 uses a bone-marrow-on-a-chip with human HSCs, plus humanized mice."}
+{"item": 53, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Pilot randomized trial of a web-based behavioral intervention; no AI and no lab methods."}
+{"item": 54, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Trains AI/machine learning algorithms on whole-slide placenta images to annotate structures and detect preeclampsia."}
+{"item": 55, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Surveys, medical records and interviews in a mixed-methods cohort; no AI and no lab methods."}
+{"item": 56, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Trains and validates AI/ML classifiers on cfDNA methylation sequencing data for cancer detection."}
+{"item": 57, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Uses familial AD iPSC-derived neurons as a human model alongside knock-in mice."}
+{"item": 58, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Statistical and computational analysis of TCGA and DepMap data; no machine learning named, no lab work."}
+{"item": 59, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Junction remodeling studied in Xenopus embryos; no AI and no listed lab-based method."}
+{"item": 60, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Bacterial cultures and in vitro gut community models with fluorescent sensors; not organoids or organ chips."}

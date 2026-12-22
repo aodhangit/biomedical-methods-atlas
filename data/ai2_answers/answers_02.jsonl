@@ -1,0 +1,20 @@
+{"item": 21, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Project 1 plans augmented identification algorithms using novel artificial intelligence approaches; functional assays are not one of the listed lab-based methods."}
+{"item": 22, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Education intervention trial in community colleges; no AI/ML and no lab methods."}
+{"item": 23, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned analysis applies machine-learning models to predict driving outcomes after brain injury; no lab methods."}
+{"item": 24, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Acellular antimicrobial dermal scaffold tested in animal wound models; a biomaterial device, not engineered tissue as defined; no AI."}
+{"item": 25, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Shared SPR instrument purchase for biomolecular interaction studies; no AI and no listed lab methods."}
+{"item": 26, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops hybrid-learning multi-omics prognosis models and computational drug repurposing; experimental validation method unspecified, no listed lab methods."}
+{"item": 27, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Specific aim uses natural language processing on EHR data to improve quality measurement; no lab methods."}
+{"item": 28, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Structure-based Hsp90 inhibitor optimization and target validation; no AI and no listed lab methods mentioned."}
+{"item": 29, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organ_chip"], "reason": "Develops a microfluidic organotypic 3D blood-brain barrier chip model (SynBBB) for toxicity screening; no AI."}
+{"item": 30, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Blood biomarker study within an exercise/cognitive training RCT; standard statistics, no lab-based methods."}
+{"item": 31, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Optimizes a dried blood spot collection device for lead testing; no AI and no listed lab methods."}
+{"item": 32, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Integrates computational chemistry with machine learning to evolve polymers; porcine dermal explants are tissue samples, not listed lab methods."}
+{"item": 33, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Aging research center with cores and training; no AI/ML or lab-based methods planned."}
+{"item": 34, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Career award adapting behavior management for language intervention with a pilot trial; no AI or lab methods."}
+{"item": 35, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Genome editing in human cell types and animal models; iPSC derivation not stated, no AI."}
+{"item": 36, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Fiber photometry and electrophysiology in Shank3 knockout mice; no AI and no listed lab methods."}
+{"item": 37, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc", "engineered_tissue", "organ_chip"], "reason": "hiPSC-derived endothelial cells and osteoprogenitors in laser-printed hydrogel biochips with perfused channels, a microvascular chip model; no AI."}
+{"item": 38, "uses_ai": "unclear", "lab_based": "no", "lab_methods": [], "reason": "Very short abstract describing a logic-programming reasoning tool (symbolic/probabilistic logic); not clearly machine learning, so undecidable from the text."}
+{"item": 39, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 uses deep learning on EMG datasets for long-term exoskeleton control; no lab methods."}
+{"item": 40, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Uses natural language processing, machine learning and a trained language model chatbot; no lab methods."}

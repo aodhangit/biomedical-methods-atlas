@@ -1,0 +1,423 @@
+{
+ "note": "Reference = model/second-opinion agreement, or the owner's judgment on the 19 disagreements. Not a full hand check of 200 grants.",
+ "periods": {
+  "early": {
+   "ai": {
+    "model_yes_right": {
+     "k": 26,
+     "n": 30,
+     "pct": 86.7,
+     "ci": [
+      70.3,
+      94.7
+     ]
+    },
+    "model_no_right": {
+     "k": 50,
+     "n": 50,
+     "pct": 100.0,
+     "ci": [
+      92.9,
+      100
+     ]
+    },
+    "weighted_accuracy": [
+     99.4,
+     [
+      94.65,
+      99.66
+     ]
+    ],
+    "model_share": 4.47,
+    "corrected_share": [
+     3.88,
+     [
+      3.42,
+      8.51
+     ]
+    ]
+   },
+   "lab": {
+    "model_yes_right": {
+     "k": 15,
+     "n": 20,
+     "pct": 75.0,
+     "ci": [
+      53.1,
+      88.8
+     ]
+    },
+    "model_no_right": {
+     "k": 77,
+     "n": 77,
+     "weighted_pct": 100.0
+    },
+    "weighted_accuracy": [
+     98.73,
+     [
+      93.91,
+      99.22
+     ]
+    ],
+    "model_share": 5.09,
+    "corrected_share": [
+     3.82,
+     [
+      3.1,
+      8.67
+     ]
+    ]
+   },
+   "lab_unclear_as_yes": {
+    "model_yes_right": {
+     "k": 15,
+     "n": 20,
+     "pct": 75.0,
+     "ci": [
+      53.1,
+      88.8
+     ]
+    },
+    "model_no_right": {
+     "k": 77,
+     "n": 77,
+     "weighted_pct": 100.0
+    },
+    "weighted_accuracy": [
+     98.73,
+     [
+      93.72,
+      99.22
+     ]
+    ],
+    "model_share": 5.09,
+    "corrected_share": [
+     3.82,
+     [
+      3.04,
+      8.68
+     ]
+    ]
+   }
+  },
+  "recent": {
+   "ai": {
+    "model_yes_right": {
+     "k": 28,
+     "n": 30,
+     "pct": 93.3,
+     "ci": [
+      78.7,
+      98.2
+     ]
+    },
+    "model_no_right": {
+     "k": 50,
+     "n": 50,
+     "pct": 100.0,
+     "ci": [
+      92.9,
+      100
+     ]
+    },
+    "weighted_accuracy": [
+     99.33,
+     [
+      94.64,
+      99.72
+     ]
+    ],
+    "model_share": 9.99,
+    "corrected_share": [
+     9.33,
+     [
+      8.34,
+      13.64
+     ]
+    ]
+   },
+   "lab": {
+    "model_yes_right": {
+     "k": 16,
+     "n": 20,
+     "pct": 80.0,
+     "ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "model_no_right": {
+     "k": 77,
+     "n": 77,
+     "weighted_pct": 100.0
+    },
+    "weighted_accuracy": [
+     98.58,
+     [
+      93.77,
+      99.16
+     ]
+    ],
+    "model_share": 7.12,
+    "corrected_share": [
+     5.69,
+     [
+      4.65,
+      10.33
+     ]
+    ]
+   },
+   "lab_unclear_as_yes": {
+    "model_yes_right": {
+     "k": 17,
+     "n": 20,
+     "pct": 85.0,
+     "ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "model_no_right": {
+     "k": 77,
+     "n": 77,
+     "weighted_pct": 100.0
+    },
+    "weighted_accuracy": [
+     98.93,
+     [
+      94.16,
+      99.4
+     ]
+    ],
+    "model_share": 7.12,
+    "corrected_share": [
+     6.05,
+     [
+      5.1,
+      10.63
+     ]
+    ]
+   }
+  }
+ },
+ "change_recent_minus_early": {
+  "ai": {
+   "model_points": 5.52,
+   "corrected_points": [
+    5.45,
+    [
+     1.06,
+     9.2
+    ]
+   ],
+   "model_ratio": 2.23,
+   "corrected_ratio": [
+    2.4,
+    [
+     1.12,
+     3.33
+    ]
+   ]
+  },
+  "lab": {
+   "model_points": 2.03,
+   "corrected_points": [
+    1.87,
+    [
+     -2.52,
+     6.02
+    ]
+   ],
+   "model_ratio": 1.4,
+   "corrected_ratio": [
+    1.49,
+    [
+     0.7,
+     2.59
+    ]
+   ]
+  },
+  "lab_unclear_as_yes": {
+   "model_points": 2.03,
+   "corrected_points": [
+    2.23,
+    [
+     -2.19,
+     6.21
+    ]
+   ],
+   "model_ratio": 1.4,
+   "corrected_ratio": [
+    1.58,
+    [
+     0.74,
+     2.69
+    ]
+   ]
+  }
+ },
+ "live_animals_v4_validation": {
+  "note": "100-grant v4 blind validation (consensus of two people, one of them the author), NIH extramural only; 'blind' = labels made without seeing the model; 'after' = after the owner's review of disagreements with the model visible (leans optimistic). About 11 grants per fiscal year, so unweighted within a period.",
+  "excluded_not_extramural": 22,
+  "recent": {
+   "blind_agreement": {
+    "k": 27,
+    "n": 28,
+    "pct": 96.4,
+    "ci": [
+     82.3,
+     99.4
+    ]
+   },
+   "after_review_agreement": {
+    "k": 27,
+    "n": 28,
+    "pct": 96.4,
+    "ci": [
+     82.3,
+     99.4
+    ]
+   },
+   "hand_share": 42.9,
+   "model_share": 46.4,
+   "model_yes_right": {
+    "k": 12,
+    "n": 13,
+    "pct": 92.3,
+    "ci": [
+     66.7,
+     98.6
+    ]
+   },
+   "model_no_right": {
+    "k": 15,
+    "n": 15,
+    "pct": 100.0,
+    "ci": [
+     79.6,
+     100
+    ]
+   }
+  },
+  "all": {
+   "blind_agreement": {
+    "k": 74,
+    "n": 78,
+    "pct": 94.9,
+    "ci": [
+     87.5,
+     98.0
+    ]
+   },
+   "after_review_agreement": {
+    "k": 77,
+    "n": 78,
+    "pct": 98.7,
+    "ci": [
+     93.1,
+     99.8
+    ]
+   },
+   "hand_share": 39.7,
+   "model_share": 44.9,
+   "model_yes_right": {
+    "k": 31,
+    "n": 35,
+    "pct": 88.6,
+    "ci": [
+     74.0,
+     95.5
+    ]
+   },
+   "model_no_right": {
+    "k": 43,
+    "n": 43,
+    "pct": 100.0,
+    "ci": [
+     91.8,
+     100
+    ]
+   }
+  },
+  "early": {
+   "blind_agreement": {
+    "k": 24,
+    "n": 24,
+    "pct": 100.0,
+    "ci": [
+     86.2,
+     100
+    ]
+   },
+   "after_review_agreement": {
+    "k": 24,
+    "n": 24,
+    "pct": 100.0,
+    "ci": [
+     86.2,
+     100
+    ]
+   },
+   "hand_share": 45.8,
+   "model_share": 45.8,
+   "model_yes_right": {
+    "k": 11,
+    "n": 11,
+    "pct": 100.0,
+    "ci": [
+     74.1,
+     100
+    ]
+   },
+   "model_no_right": {
+    "k": 13,
+    "n": 13,
+    "pct": 100.0,
+    "ci": [
+     77.2,
+     100
+    ]
+   }
+  },
+  "middle": {
+   "blind_agreement": {
+    "k": 23,
+    "n": 26,
+    "pct": 88.5,
+    "ci": [
+     71.0,
+     96.0
+    ]
+   },
+   "after_review_agreement": {
+    "k": 26,
+    "n": 26,
+    "pct": 100.0,
+    "ci": [
+     87.1,
+     100
+    ]
+   },
+   "hand_share": 30.8,
+   "model_share": 42.3,
+   "model_yes_right": {
+    "k": 8,
+    "n": 11,
+    "pct": 72.7,
+    "ci": [
+     43.4,
+     90.3
+    ]
+   },
+   "model_no_right": {
+    "k": 15,
+    "n": 15,
+    "pct": 100.0,
+    "ci": [
+     79.6,
+     100
+    ]
+   }
+  }
+ }
+}

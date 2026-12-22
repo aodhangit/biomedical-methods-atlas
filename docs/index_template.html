@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is NIH moving away from animal research?</title>
+<meta name="description" content="How many new NIH grants to outside researchers plan to use live animals, fiscal years 2018 to 2026. A finished snapshot.">
+<link rel="canonical" href="{{SITE}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is NIH moving away from animal research?">
+<meta property="og:description" content="How many new NIH grants to outside researchers plan to use live animals, fiscal years 2018 to 2026.">
+<meta property="og:url" content="{{SITE}}">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="in"><a class="brand" href="index.html">Animal use in NIH grants</a>
+<nav class="main" aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="explorer.html">Explorer</a><a href="brief.html">Brief</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="in">
+<h1>Is NIH moving away from animal research?</h1>
+<p class="answer">Not in its new grants so far. In fiscal year 2018, <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> planned to use live animals. In 2026, it was <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span>.</p>
+<form class="search" action="explorer.html" method="get" id="sf">
+<label for="q">Search by disease, method or university</label>
+<div class="row"><input type="search" id="q" name="q" autocomplete="off"><button class="btn" type="submit">Search grants</button></div>
+</form>
+</div></div>
+
+<section class="blk"><div class="in">
+<h2>What changed, and what didn't</h2>
+<ul class="find">
+<li>In 2026, <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span> of new grants planned to use live animals, compared with <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> in 2018. That is no clear change: <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#fy=2026&amp;an=yes">See the grants</a></li>
+<li>The share stayed between <span data-v="live_animals_range.min" data-f="pct"></span> (<span data-v="live_animals_range.min_year"></span>) and <span data-v="live_animals_range.max" data-f="pct"></span> (<span data-v="live_animals_range.max_year"></span>) in every year. <a id="minlink" href="explorer.html">See the grants</a></li>
+<li>Grants planning to use lab-grown models (organoids, organ chips, iPSC-derived cells or engineered tissue) rose from <span data-v="by_year.2018.lab_based.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.lab_based.pct" data-f="pct"></span> in 2026, up <span data-v="change.lab_based_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.lab_based_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.lab_based_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#fy=2026&amp;lab=any">See the grants</a>
+<br><span class="note">When we re-checked <span data-v="check_lab_based.drawn_lab"></span> grants with this label, <span id="nheld"></span> didn't hold up, at a similar rate in early and recent years. So the true shares are probably lower than shown.</span></li>
+</ul>
+<p class="note">Differences are calculated before rounding.</p>
+<figure>
+<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span><span class="note">Shaded: 95% interval</span></div>
+<svg class="chart" id="chart" role="img"></svg>
+</figure>
+<details class="tbl"><summary>Show the numbers as a table</summary><div class="scroll"><table id="tb"></table></div></details>
+</div></section>
+
+<section class="blk"><div class="in">
+<h2>Why it matters</h2>
+<p>In 2025, NIH said it would put more weight on research methods based on human biology, such as lab-grown tissue and computer models. This site checks whether new grants show that change.</p>
+</div></section>
+
+<section class="blk"><div class="in">
+<h2>How we know</h2>
+<p>We read the public summary of <span data-v="total_labeled" data-f="num"></span> new NIH grants awarded to outside researchers from 2018 to 2026. Each was labeled by whether the planned work uses live animals. AI assisted with the labeling. In a check of 100 grants, the labels matched human judgment <span id="blind"></span> of the time before disagreements were reviewed, and <span id="after"></span> after.</p>
+<p><a href="brief.html">Read the brief</a> for the method and the checks.</p>
+</div></section>
+
+<section class="blk"><div class="in">
+<h2>What this can't tell you</h2>
+<p>Summaries don't always mention every method. The labels can be wrong, and a change over time doesn't show what caused it. "Live animals" here means vertebrates other than people, such as mice, fish and monkeys.</p>
+</div></section>
+</main>
+<footer class="site"><div class="in">
+<p>An independent project by Aodhan Kawakyu-O'Connor. Not affiliated with NIH or FDA. Data from NIH RePORTER, collected {{COLLECTED}}.</p>
+<p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a> (MIT and CC BY 4.0).</p>
+</div></footer>
+<script>window.D = __DATA__;</script>
+<script src="site.js?v=3"></script>
+<script>
+fillData(D);
+document.getElementById("nheld").textContent = fmt.num(D.check_lab_based.drawn_lab - D.check_lab_based.early.confirmed.k - D.check_lab_based.recent.confirmed.k);
+const c = D.check_live_animals;
+document.getElementById("blind").textContent = Math.round(100 * c.blind / c.n) + "%";
+document.getElementById("after").textContent = Math.round(100 * c.after / c.n) + "%";
+document.getElementById("minlink").href = `explorer.html#fy=${D.live_animals_range.min_year}&an=yes`;
+shareChart(document.getElementById("chart"), D);
+yearTable(document.getElementById("tb"), D);
+document.getElementById("sf").addEventListener("submit", e => {
+  e.preventDefault();
+  location.href = "explorer.html#q=" + encodeURIComponent(document.getElementById("q").value.trim());
+});
+</script>
+</body>
+</html>

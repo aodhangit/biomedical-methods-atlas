@@ -1,0 +1,21 @@
+{
+ "note": "eligible NIH extramural new awards per period, owner-seen grants excluded; AI = model yes; NO = model no without AI terms; LAB = model lab-based (overlaps AI and NO)",
+ "counts": {
+  "early": {
+   "eligible": 43839,
+   "AI": 1898,
+   "NO": 40545,
+   "LAB": 2231,
+   "no_with_terms": 427,
+   "unclear_no_terms": 969
+  },
+  "recent": {
+   "eligible": 39069,
+   "AI": 3766,
+   "NO": 33922,
+   "LAB": 2781,
+   "no_with_terms": 504,
+   "unclear_no_terms": 877
+  }
+ }
+}

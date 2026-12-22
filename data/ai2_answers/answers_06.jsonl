@@ -1,0 +1,20 @@
+{"item": 101, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Field sampling of wildlife and vectors with PCR and sequencing; no AI or listed lab-based methods."}
+{"item": 102, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned imaging system uses deep learning image restoration; human skin imaging, no listed lab-based methods."}
+{"item": 103, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2-3 test and deploy machine learning algorithms for behavior detection from wearable camera data."}
+{"item": 104, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organ_chip"], "reason": "Develops a microfluidic organ-on-chip lung airway device with human cells; no AI."}
+{"item": 105, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "ChIP-seq maps planned in iPSCs and neuronal cells differentiated from them; no AI."}
+{"item": 106, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Develops hiPSC-derived neuron model of KLS; virtual docking is not AI."}
+{"item": 107, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Chlamydomonas genetic and chemical screens with cellular assays; no AI or listed methods."}
+{"item": 108, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse prenatal vitamin A deficiency study with genomic assays; no AI or listed lab-based methods."}
+{"item": 109, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Plans to train a DNA language model to predict chromatin profiles; mouse work, no listed lab-based methods."}
+{"item": 110, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 3 builds integrated predictive models of immunotherapy response using deep learning; archived tissue only."}
+{"item": 111, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Applies an interpretable machine learning method to integrate reservoir and immune data; ex vivo patient cells only."}
+{"item": 112, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Uses human stem cell derived neurons, but the abstract does not say whether they come from iPSCs or embryonic stem cells."}
+{"item": 113, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Conditional TRIM9 knockout mice for neurogenesis and behavior; no AI or listed methods."}
+{"item": 114, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Research aims apply machine learning to EMR, genetic and waveform data to predict perioperative instability."}
+{"item": 115, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Phase mapping and quantitative algorithms on existing electrogram data; no machine learning stated."}
+{"item": 116, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Microglia and OPC studies with IGF-1 therapy in IVH models; no AI or listed lab-based methods."}
+{"item": 117, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["engineered_tissue"], "reason": "Aim 2 uses patient-derived organotypic epithelial raft cultures, an engineered 3D tissue model; no AI."}
+{"item": 118, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 3 develops a deep-learning model to predict hemorrhagic transformation after stroke."}
+{"item": 119, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops and validates a machine learning model to predict pneumonia cure from clinical and transcriptomic data."}
+{"item": 120, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Plasmodium genetic, cell biological and biochemical studies of rhoptry maturation; no AI or listed methods."}

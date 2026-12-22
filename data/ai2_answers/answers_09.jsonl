@@ -1,0 +1,20 @@
+{"item": 161, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 models monkey learning with deep neural networks; work uses live monkeys, no organoids, chips, iPSCs or engineered tissue."}
+{"item": 162, "uses_ai": "yes", "lab_based": "unclear", "lab_methods": [], "reason": "Develops deep learning cell-tracking tools; organoid cultures are named as targets for the tool but it is unclear whether the project grows organoids."}
+{"item": 163, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Evaluates an online care-planning tool for dementia caregivers using a validated assessment; no AI or lab methods."}
+{"item": 164, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Planned aims use hiPSC-derived microglia and hiPSC AD models alongside transgenic mice; no AI."}
+{"item": 165, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["engineered_tissue"], "reason": "Aim 1 uses a 3D organotypic skin model, an engineered tissue; no AI."}
+{"item": 166, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "scRNA-seq analysed with the PHATE embedding tool (standard analysis, not AI prediction); primary parathyroid tissue and mouse transplantation, no listed lab methods."}
+{"item": 167, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Screens AAV ITR libraries in mouse brain; no machine learning or listed lab-based methods."}
+{"item": 168, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Studies human iPSC-derived neural progenitor cells from Down syndrome; no AI."}
+{"item": 169, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "DNASE1L3-deficient mice and human patient samples; no AI or listed lab-based methods."}
+{"item": 170, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Tremor decomposition method with simulations and human muscle recordings; no AI or lab-based methods."}
+{"item": 171, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 predicts cardiovascular health using supervised machine learning techniques on CARDIA cohort data."}
+{"item": 172, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Drug manufacturing scale-up and GLP rat and dog toxicology; no AI or lab-based methods."}
+{"item": 173, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Molecular detection of clonal immunoglobulin DNA in patient specimens with diagnostic accuracy statistics; no AI or lab methods."}
+{"item": 174, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Trained neural network and deep learning image classification guide the intraoral confocal probe; no lab-based methods."}
+{"item": 175, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "FDG-PET and fall-risk assessments in older cannabis users; ordinary statistics, no AI or lab methods."}
+{"item": 176, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Develops nonparametric statistical ROC methods for pooled biomarker data; ordinary statistics, no AI."}
+{"item": 177, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops an unsupervised machine learning algorithm on DTI and clinical data to classify HIV brain injury."}
+{"item": 178, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Observational cohort measuring platelet function, pharmacogenomics and microRNAs; no AI or lab-based methods."}
+{"item": 179, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Develops ultrasound electromechanical wave imaging with parallel beamforming; no AI or lab-based methods."}
+{"item": 180, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse models with lineage-specific Del-1 deletion; no AI or listed lab-based methods."}

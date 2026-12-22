@@ -1,0 +1,20 @@
+{"item": 1, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Measure adaptation and survey of adolescent-parent dyads analysed with ordinary statistics; no AI and no lab-based methods."}
+{"item": 2, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned work applies explainable deep learning models to multimodal neuroimaging datasets; no lab-based methods."}
+{"item": 3, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Live imaging and genomics in mouse pre-implantation embryos; no AI, organoids, chips, iPSCs or engineered tissue."}
+{"item": 4, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Applies machine learning to EHR time-series data to predict new-onset VTE; no lab work."}
+{"item": 5, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Planned functional experiments include in vitro testicular organoid culturing; analysis is single-cell genomics without AI."}
+{"item": 6, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Cell-loaded hydrogels under ultrasound; unclear whether these encapsulated-cell constructs count as engineered tissue. No AI."}
+{"item": 7, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Software for annotating mesh anatomy; automated annotation uses a taxonomy, not machine learning; no lab-based methods."}
+{"item": 8, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Microfluidic screening of microbiota-host interactions may or may not be an organ chip; models are mechanistic and metabolic, not AI."}
+{"item": 9, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned use of machine learning models to transfer findings to other oligomer-forming proteins; otherwise structural biology and cell assays."}
+{"item": 10, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Compares machine learning-based epigenetic, proteomic and brain-age clock models on human datasets; no lab-based methods."}
+{"item": 11, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Uses a machine learning pipeline to optimise and validate a sperm epigenetic clock predicting time to pregnancy."}
+{"item": 12, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Tests lead compounds in HD patient-derived iPSC neurons (plus mouse studies); no AI."}
+{"item": 13, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops new dynamic causal transfer learning algorithms for personalised inference from patient-generated data; no lab work."}
+{"item": 14, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Prospective survey cohort of adolescents testing pathways with standard statistical models; no AI or lab methods."}
+{"item": 15, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Combines kinetic modeling, simulations and machine learning analyses to build a predictive efflux model; bacterial assays are not lab-based methods."}
+{"item": 16, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cluster-randomised trial of patient education and health coaching; no AI or lab-based methods."}
+{"item": 17, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Trial applies a machine learning-derived model to set personalised SpO2 targets; no lab-based methods."}
+{"item": 18, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops large language model and foundation model tools for metabolomics spectra; no lab-based methods."}
+{"item": 19, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops machine learning models on surgical video and an explainable AI coaching interface; no lab-based methods."}
+{"item": 20, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Peptide biochemistry in vitro and efficacy in an IBD mouse model; no AI or lab-based methods."}

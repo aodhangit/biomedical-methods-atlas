@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.DS_Store
+# full pull with summaries (about 500 MB): python3 nams_pull_v3.py --all-awards
+data/all/

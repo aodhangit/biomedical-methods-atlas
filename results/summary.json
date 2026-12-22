@@ -1,0 +1,383 @@
+{
+ "collected": "2026-12-22",
+ "rubric": "v4",
+ "site": "https://aodhangit.github.io/nams-funding-tracker/",
+ "repo": "https://github.com/aodhangit/nams-funding-tracker",
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "group": "New NIH grants to outside researchers (extramural), fiscal years 2018-2026",
+ "total_grants": 127829,
+ "total_labeled": 127821,
+ "by_year": {
+  "2018": {
+   "grants": 14448,
+   "labeled": 14448,
+   "all_new_grants_in_reporter": 18406,
+   "live_animals": {
+    "k": 6079,
+    "n": 14448,
+    "pct": 42.075028,
+    "ci": [
+     41.272236,
+     42.882033
+    ]
+   },
+   "lab_based": {
+    "k": 686,
+    "n": 14448,
+    "pct": 4.748062,
+    "ci": [
+     4.413154,
+     5.107028
+    ]
+   },
+   "lab_methods": {
+    "organoid": 183,
+    "organ_chip": 67,
+    "ipsc": 337,
+    "engineered_tissue": 235
+   }
+  },
+  "2019": {
+   "grants": 14593,
+   "labeled": 14593,
+   "all_new_grants_in_reporter": 18649,
+   "live_animals": {
+    "k": 5994,
+    "n": 14593,
+    "pct": 41.074488,
+    "ci": [
+     40.27872,
+     41.874953
+    ]
+   },
+   "lab_based": {
+    "k": 709,
+    "n": 14593,
+    "pct": 4.858494,
+    "ci": [
+     4.521383,
+     5.219365
+    ]
+   },
+   "lab_methods": {
+    "organoid": 214,
+    "organ_chip": 68,
+    "ipsc": 364,
+    "engineered_tissue": 245
+   }
+  },
+  "2020": {
+   "grants": 14878,
+   "labeled": 14878,
+   "all_new_grants_in_reporter": 19145,
+   "live_animals": {
+    "k": 6221,
+    "n": 14878,
+    "pct": 41.813416,
+    "ci": [
+     41.02303,
+     42.608028
+    ]
+   },
+   "lab_based": {
+    "k": 837,
+    "n": 14878,
+    "pct": 5.625756,
+    "ci": [
+     5.266826,
+     6.007595
+    ]
+   },
+   "lab_methods": {
+    "organoid": 300,
+    "organ_chip": 77,
+    "ipsc": 430,
+    "engineered_tissue": 246
+   }
+  },
+  "2021": {
+   "grants": 14926,
+   "labeled": 14925,
+   "all_new_grants_in_reporter": 18851,
+   "live_animals": {
+    "k": 6068,
+    "n": 14925,
+    "pct": 40.656616,
+    "ci": [
+     39.871074,
+     41.446967
+    ]
+   },
+   "lab_based": {
+    "k": 868,
+    "n": 14925,
+    "pct": 5.815745,
+    "ci": [
+     5.451508,
+     6.202722
+    ]
+   },
+   "lab_methods": {
+    "organoid": 308,
+    "organ_chip": 74,
+    "ipsc": 437,
+    "engineered_tissue": 254
+   }
+  },
+  "2022": {
+   "grants": 15066,
+   "labeled": 15066,
+   "all_new_grants_in_reporter": 19015,
+   "live_animals": {
+    "k": 6020,
+    "n": 15066,
+    "pct": 39.95752,
+    "ci": [
+     39.178034,
+     40.742127
+    ]
+   },
+   "lab_based": {
+    "k": 917,
+    "n": 15066,
+    "pct": 6.086553,
+    "ci": [
+     5.715857,
+     6.479637
+    ]
+   },
+   "lab_methods": {
+    "organoid": 358,
+    "organ_chip": 66,
+    "ipsc": 453,
+    "engineered_tissue": 276
+   }
+  },
+  "2023": {
+   "grants": 14739,
+   "labeled": 14738,
+   "all_new_grants_in_reporter": 18626,
+   "live_animals": {
+    "k": 5973,
+    "n": 14738,
+    "pct": 40.527887,
+    "ci": [
+     39.737825,
+     41.322886
+    ]
+   },
+   "lab_based": {
+    "k": 919,
+    "n": 14738,
+    "pct": 6.235581,
+    "ci": [
+     5.856484,
+     6.637488
+    ]
+   },
+   "lab_methods": {
+    "organoid": 357,
+    "organ_chip": 66,
+    "ipsc": 483,
+    "engineered_tissue": 264
+   }
+  },
+  "2024": {
+   "grants": 13951,
+   "labeled": 13946,
+   "all_new_grants_in_reporter": 17624,
+   "live_animals": {
+    "k": 5466,
+    "n": 13946,
+    "pct": 39.194034,
+    "ci": [
+     38.386875,
+     40.007145
+    ]
+   },
+   "lab_based": {
+    "k": 889,
+    "n": 13946,
+    "pct": 6.374588,
+    "ci": [
+     5.981014,
+     6.792189
+    ]
+   },
+   "lab_methods": {
+    "organoid": 386,
+    "organ_chip": 88,
+    "ipsc": 445,
+    "engineered_tissue": 259
+   }
+  },
+  "2025": {
+   "grants": 11273,
+   "labeled": 11272,
+   "all_new_grants_in_reporter": 14684,
+   "live_animals": {
+    "k": 4636,
+    "n": 11272,
+    "pct": 41.12846,
+    "ci": [
+     40.223227,
+     42.039738
+    ]
+   },
+   "lab_based": {
+    "k": 784,
+    "n": 11272,
+    "pct": 6.955287,
+    "ci": [
+     6.50017,
+     7.439735
+    ]
+   },
+   "lab_methods": {
+    "organoid": 324,
+    "organ_chip": 70,
+    "ipsc": 410,
+    "engineered_tissue": 194
+   }
+  },
+  "2026": {
+   "grants": 13955,
+   "labeled": 13955,
+   "all_new_grants_in_reporter": 17007,
+   "live_animals": {
+    "k": 5754,
+    "n": 13955,
+    "pct": 41.232533,
+    "ci": [
+     40.418323,
+     42.051569
+    ]
+   },
+   "lab_based": {
+    "k": 1115,
+    "n": 13955,
+    "pct": 7.989968,
+    "ci": [
+     7.551579,
+     8.45148
+    ]
+   },
+   "lab_methods": {
+    "organoid": 502,
+    "organ_chip": 105,
+    "ipsc": 567,
+    "engineered_tissue": 273
+   }
+  }
+ },
+ "change": {
+  "live_animals_2018_2026": {
+   "points": -0.842495,
+   "ci": [
+    -1.989264,
+    0.304275
+   ],
+   "clear": "no clear change"
+  },
+  "live_animals_2024_2026": {
+   "points": 2.038499,
+   "ci": [
+    0.888046,
+    3.188952
+   ],
+   "clear": "up"
+  },
+  "lab_based_2018_2026": {
+   "points": 3.241906,
+   "ci": [
+    2.6739,
+    3.809911
+   ],
+   "clear": "up"
+  }
+ },
+ "live_animals_range": {
+  "min": 39.194034,
+  "min_year": 2024,
+  "max": 42.075028,
+  "max_year": 2018
+ },
+ "check_live_animals": {
+  "n": 100,
+  "blind": 93,
+  "after": 97,
+  "model_yes": 45,
+  "model_yes_hand_no": 5,
+  "model_no_hand_yes": 2,
+  "hand_yes": 42,
+  "outside_group": 22,
+  "blind_share": {
+   "k": 93,
+   "n": 100,
+   "pct": 93.0,
+   "ci": [
+    86.250329,
+    96.568118
+   ]
+  },
+  "after_share": {
+   "k": 97,
+   "n": 100,
+   "pct": 97.0,
+   "ci": [
+    91.547922,
+    98.974566
+   ]
+  }
+ },
+ "check_lab_based": {
+  "early": {
+   "confirmed": {
+    "k": 15,
+    "n": 20,
+    "pct": 75.0,
+    "ci": [
+     53.1,
+     88.8
+    ]
+   },
+   "not_lab_found": {
+    "k": 77,
+    "n": 77,
+    "weighted_pct": 100.0
+   }
+  },
+  "recent": {
+   "confirmed": {
+    "k": 16,
+    "n": 20,
+    "pct": 80.0,
+    "ci": [
+     58.4,
+     91.9
+    ]
+   },
+   "not_lab_found": {
+    "k": 77,
+    "n": 77,
+    "weighted_pct": 100.0
+   }
+  },
+  "judged_by_hand": 11,
+  "drawn_lab": 40,
+  "not_lab_checked": 154,
+  "second_reading_total": 200,
+  "other_marked": 6,
+  "not_lab_found_any": 0
+ }
+}

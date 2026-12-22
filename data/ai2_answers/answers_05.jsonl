@@ -1,0 +1,20 @@
+{"item": 81, "uses_ai": "yes", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Aim 2 uses ML-based image analysis of drug responses; planned work studies patient-derived xenograft breast cancer organoids."}
+{"item": 82, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned imaging platform is combined with deep learning-based image analysis; work is in vertebrate embryos, no listed lab-based method."}
+{"item": 83, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cellular approaches and mouse models of Nav1.5 dysfunction; no AI and no organoids, chips, iPSC-derived cells or engineered tissue."}
+{"item": 84, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Neutrophil biology program with a bioinformatics core; no AI/ML and no listed lab-based method described."}
+{"item": 85, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 1 uses machine-learning based methods to classify mouse behaviors; no listed lab-based method."}
+{"item": 86, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned work validates a machine learning EEG model for stroke classification; clinical study, no lab-based method."}
+{"item": 87, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Communications research using qualitative methods, interviews and surveys; no AI and no lab work."}
+{"item": 88, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 develops XGBoost-based risk models; secondary analysis of patient data with no lab-based method."}
+{"item": 89, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Builds human PSC-derived cortical organoids and assembloids with pericytes and microglia; no AI described."}
+{"item": 90, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Perturbation and interaction assays in avian embryos; no AI and no listed lab-based method."}
+{"item": 91, "uses_ai": "unclear", "lab_based": "no", "lab_methods": [], "reason": "Aim 3 names a kernel machine learning approach, which may be a standard statistical kernel association test; no lab work."}
+{"item": 92, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Planned bi-cell therapy uses hiPSC-derived hepatocyte-like cells and endothelial cells; no AI described."}
+{"item": 93, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Aim 2 maps trans effects on protein levels in induced pluripotent stem cells; no AI described."}
+{"item": 94, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Device development tested in rodent models; no AI and no listed lab-based method."}
+{"item": 95, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Vitrification of donor TMJ disc allografts, native tissue not engineered; no AI."}
+{"item": 96, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Aim 1 profiles exosomes from CRC organoid models; prediction uses bioinformatics tools, not AI."}
+{"item": 97, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Aims study patient iPSC-derived hepatocytes (iHeps); no AI described."}
+{"item": 98, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid", "ipsc"], "reason": "Aim 1 uses pluripotent stem cell-derived PGCLCs and xenogeneic reconstituted testis organoids; no AI described."}
+{"item": 99, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Sampling methods will augment molecular dynamics with machine learning structural prediction; purely computational, no lab work."}
+{"item": 100, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cultured podocytes, mouse models and a patient cohort; no AI and no listed lab-based method."}

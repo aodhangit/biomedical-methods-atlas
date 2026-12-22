@@ -1,0 +1,20 @@
+{"item": 141, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Planned work scales up manufacturing of megakaryocyte-like cells differentiated from induced pluripotent stem cells; no AI or machine learning is described."}
+{"item": 142, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Uses transfected HEK293 cells, primary brain endothelial cells and knockout mice; no listed lab-based method or AI."}
+{"item": 143, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Aim 1 tests LGR5 vs GLI1 progenitors' competency to produce taste cell-replete lingual organoids; no AI."}
+{"item": 144, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Develops graph-theoretic algorithms for genetic interaction networks validated in yeast; no machine learning named in planned work, no lab-based method."}
+{"item": 145, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Implementation research with interviews, surveys and a pilot clinical breast exam intervention; no AI or lab-based methods."}
+{"item": 146, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cryo-EM structures and electrophysiology of CALHM channels; no AI or listed lab-based method."}
+{"item": 147, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Patient PET/MRI imaging to quantify HER2 and vasculature; no AI or lab-based method in planned aims."}
+{"item": 148, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse studies of hepatic epigenetic memory after estrogen exposure; no AI or listed lab-based method."}
+{"item": 149, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["engineered_tissue"], "reason": "Planned work tests sphere-derived vocal fold epithelial stem cells as a cell source for vocal fold tissue engineering; no AI."}
+{"item": 150, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["engineered_tissue"], "reason": "Aim 2 implants bioprinted engineered bone grafts made from osteogenic spheroids; no AI."}
+{"item": 151, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "High-throughput small-molecule screening plus mouse and human beta-cell studies; no AI or listed lab-based method."}
+{"item": 152, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "MRS, LC-MS and imaging in melanoma cells and mouse models; no AI or listed lab-based method."}
+{"item": 153, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Planned analyses apply model-free and model-based reinforcement learning algorithms to primate behavior and prefrontal activity; primates, no lab-based method."}
+{"item": 154, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Will deploy AI-assisted tools for data harmonization and parameterizing multi-scale computational models; no lab-based method."}
+{"item": 155, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aims use supervised machine learning models on biobank genetic data and metagenomic data; no lab-based method."}
+{"item": 156, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Conditional knockout mouse model, single-cell transcriptomics and dendritic cell vaccine; no AI or listed lab-based method."}
+{"item": 157, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Uses virtual screening and unspecified '3D in vitro models of the BBB' that may or may not be organ chips; no AI named."}
+{"item": 158, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Aim 1 uses 3D organoid models alongside air-liquid interface nasal epithelial cultures; no AI."}
+{"item": 159, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 uses statistical machine learning to explain geographic variation in telemental health uptake; no lab-based method."}
+{"item": 160, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Uses a human iPS cell-based 3D brain tissue microsphere of neurons, astrocytes and microglia; no AI."}

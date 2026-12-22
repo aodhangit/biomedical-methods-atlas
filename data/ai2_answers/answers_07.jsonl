@@ -1,0 +1,20 @@
+{"item": 121, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Develops and pilots a data collection tool for smart-pump medication errors in the NICU; no AI and no lab-based methods."}
+{"item": 122, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse genetic studies of periportal mesenchyme and Notch/Ihh signalling; no organoids, chips, iPSCs or engineered tissue, and no AI."}
+{"item": 123, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Tumor and adipose DDR1 biology and immunity studies; no listed lab-based method or AI named in planned aims."}
+{"item": 124, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Click chemistry, isolated cardiomyocytes and knockout mice; ordinary primary cells, not a listed lab-based method; no AI."}
+{"item": 125, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse HSPC studies with single-cell RNA-seq and CUT&RUN; standard analysis, no AI and no lab-based methods."}
+{"item": 126, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Covalent ligand discovery, cellular assays and co-crystal structures for Nurr1; no AI and no listed lab-based method."}
+{"item": 127, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Human neurofeedback reflex-conditioning feasibility study; no AI or machine learning and no lab-based methods."}
+{"item": 128, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Recombinant TDP-43 fibril generation and cryo-EM structure comparison; no AI and no listed lab-based method."}
+{"item": 129, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Develops fibrosis analysis and quantitation tools drawing on the team's novel artificial intelligence approaches for slide images; no lab-based methods."}
+{"item": 130, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "NMR and EPR of TCR transmembrane domains plus T cell mutagenesis assays; no AI and no lab-based methods."}
+{"item": 131, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse models of systemic inflammation, engineered mice and behaviour tests; no AI and no listed lab-based method."}
+{"item": 132, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Uses human iPSC-derived neurons with BCAT1 knockdown for neurodegeneration and metabolomics assays; no AI."}
+{"item": 133, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "In silico 3D structural analysis plus in vitro functional assays of ABCA4 variants; no AI or ML named, no lab-based methods."}
+{"item": 134, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organoid"], "reason": "Uses 3D human brown adipose organoids and white adipose organoids to study heat adaptation; no AI."}
+{"item": 135, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Biochemical mitochondria isolation and proteomics in cell lines and cellular disease models; no AI and no listed lab-based method."}
+{"item": 136, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Tests engineered thioredoxin in an in vivo mouse lung injury model; no AI and no lab-based methods."}
+{"item": 137, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 1 distinguishes olfactory from respiratory epithelium in µOCT images with manual and AI algorithms; no lab-based methods."}
+{"item": 138, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Biophysical stability and antifreeze activity studies of insect proteins with enhancers; no AI and no lab-based methods."}
+{"item": 139, "uses_ai": "unclear", "lab_based": "no", "lab_methods": [], "reason": "Radio-pathomic maps predict pathology from MRI, but the abstract never says whether the predictive models are machine learning or statistical."}
+{"item": 140, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Research aims use cohort data and viral metagenomics; generative AI appears only in the mentoring curriculum, a training goal, not research."}

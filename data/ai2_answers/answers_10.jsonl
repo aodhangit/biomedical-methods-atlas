@@ -1,0 +1,20 @@
+{"item": 181, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mechanistic studies in cell lines, nanoparticle synthesis and xenograft/PDX models; no machine learning and none of the listed lab-based methods."}
+{"item": 182, "uses_ai": "yes", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Aims use contrastive machine learning on single-cell RNAseq for variant interpretation in iPSC-derived cardiomyocytes."}
+{"item": 183, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Planned work is crowd-sourced human neuronal reconstruction and a database; machine learning is only a hoped-for downstream use of the data."}
+{"item": 184, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Biochemical assay development and high-throughput chemical screening; no machine learning or listed lab-based methods."}
+{"item": 185, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 uses machine learning to develop warfarin dosing models from clinical trial data."}
+{"item": 186, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse genetics, sensory neuron studies in vitro and behaviour; no machine learning or listed lab-based methods."}
+{"item": 187, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Cell signaling studies of DNA damage and NF-kB; no machine learning or listed lab-based methods."}
+{"item": 188, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Career award using cohort data with statistical mixture and mediation models; no machine learning or lab-based methods."}
+{"item": 189, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Direct fibroblast reprogramming with tissue recombination grafts in vivo and bioinformatics; not iPSC-derived, organoid or engineered tissue as defined."}
+{"item": 190, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["organ_chip"], "reason": "Uses an advanced in vitro microfluidic blood-brain barrier model with primary human cells, a microphysiological system."}
+{"item": 191, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Clinical CAR-NK trial, correlative studies and CRISPR screens in NK cells and cell lines; no AI or listed lab-based methods."}
+{"item": 192, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Myoblast culture and mouse studies of EphA7; tissue engineering is only a potential application."}
+{"item": 193, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Tunable material substrates for cell mechanobiology; not described as organ chips, engineered tissue or iPSC-derived cells."}
+{"item": 194, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Endothelial calcium signaling and force studies in cell monolayers and lung; no machine learning or listed lab-based methods."}
+{"item": 195, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Primary mouse and human erythroid cells for mechanistic studies; no machine learning or listed lab-based methods."}
+{"item": 196, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Click-chemistry drug screen on cartilage tissue, a rat OA model and population analysis; no AI or listed lab-based methods."}
+{"item": 197, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse tumor models, flow cytometry and single-cell RNAseq of T cells; no machine learning or listed lab-based methods."}
+{"item": 198, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Microfluidic chambers and automated image analysis for rotifers; image analysis not described as machine learning, and not an organ chip."}
+{"item": 199, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Planned studies compare control and JNCL patient hiPSC-derived RPE cells."}
+{"item": 200, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Aim 1 uses an iPSC model to generate neural crest-derived osteogenic lineage cells."}

@@ -1,0 +1,20 @@
+{"item": 61, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Physics-based large-scale molecular simulation software; no machine learning and no lab-based culture methods."}
+{"item": 62, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Uses human pluripotent stem cell-derived neurons, but does not say whether they are iPSC or embryonic stem cell lines; standard RNA-seq and proteomics analysis."}
+{"item": 63, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Develops stimulated Raman super-resolution microscopy; no AI and no organoids, chips, iPSC cells or engineered tissue."}
+{"item": 64, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Will develop deep learning and deep neural network models for scRNA-seq imputation and regulatory network reconstruction; purely computational."}
+{"item": 65, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Research aims include creating and validating a natural language processing extraction method for clinical notes; epidemiology, no lab methods."}
+{"item": 66, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Drosophila lineage tracing, calcium imaging and connectomics; no AI and no listed lab-based methods."}
+{"item": 67, "uses_ai": "no", "lab_based": "unclear", "lab_methods": [], "reason": "Uses AS-derived human neurons, likely iPSC-derived but the source is not stated; otherwise mouse neurons and mice."}
+{"item": 68, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Studies colonic tuft cells and immunity in vivo; no organoids or other listed methods named, and no AI."}
+{"item": 69, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Human PET imaging study of FAAH during cannabis withdrawal; no AI and no lab-based methods."}
+{"item": 70, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Exposure assays and causal network modeling of multiomics data; no machine learning named and no lab-based methods."}
+{"item": 71, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse model with chemogenetics, optogenetics and snRNA-seq; no AI and no listed lab-based methods."}
+{"item": 72, "uses_ai": "no", "lab_based": "yes", "lab_methods": ["ipsc"], "reason": "Deep mutational scanning in human iPSC-derived cardiomyocytes; analysis uses statistical approaches, not machine learning."}
+{"item": 73, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse infection models and cultured CD8+ T cells; no AI and no listed lab-based methods."}
+{"item": 74, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Will develop deep learning and convolutional neural network reconstruction for quantitative MRI; no lab-based methods."}
+{"item": 75, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Mouse genetic perturbations and gene regulatory network analysis by standard bioinformatics; no AI and no lab-based methods."}
+{"item": 76, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Human molecular imaging with SPECT and MRI in scleroderma patients; no AI and no lab-based methods."}
+{"item": 77, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Aim 2 develops an AI classifier for smartphone thermal-imaging screening of neuropathy; no lab-based methods."}
+{"item": 78, "uses_ai": "yes", "lab_based": "no", "lab_methods": [], "reason": "Will develop learning-based methods for low-count SPECT reconstruction within the dosimetry platform; clinical, no lab-based methods."}
+{"item": 79, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Treg-specific gene targeting in mice and microbiome work; no AI and no listed lab-based methods."}
+{"item": 80, "uses_ai": "no", "lab_based": "no", "lab_methods": [], "reason": "Randomized behavioral therapy trial in autistic youth; no AI and no lab-based methods."}
