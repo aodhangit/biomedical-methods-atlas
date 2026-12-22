@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NAMs Tracker - classify many grants with the Message Batches API (half price)
+Biomedical Methods Atlas - classify many grants with the Message Batches API (half price)
 -----------------------------------------------------------------------------
 Same rubric, model and output files as classify_grants.py, but sends each input
 file as one batch job. Batches usually finish within an hour (up to 24h) and

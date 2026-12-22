@@ -32,7 +32,7 @@ function shareChart(svg, D) {
 function yearTable(table, D) {
   table.innerHTML = `<thead><tr><th scope="col">Fiscal year</th><th scope="col">Grants labeled</th><th scope="col">Plan to use live animals</th><th scope="col">95% interval</th><th scope="col">Plan to use lab-grown models</th><th scope="col">95% interval</th></tr></thead><tbody>`
     + D.years.map(y => { const r = D.by_year[y], a = r.live_animals, b = r.lab_based;
-      return `<tr><th scope="row">${y}</th><td>${fmt.num(r.labeled)}</td><td>${fmt.pct(a.pct)} (${fmt.num(a.k)})</td><td>${fmt.pct(a.ci[0])}–${fmt.pct(a.ci[1])}</td><td>${fmt.pct(b.pct)} (${fmt.num(b.k)})</td><td>${fmt.pct(b.ci[0])}–${fmt.pct(b.ci[1])}</td></tr>`; }).join("") + "</tbody>";
+      return `<tr><th scope="row">${y}</th><td>${fmt.num(r.labeled)}</td><td>${fmt.pct(a.pct)} (${fmt.num(a.k)})</td><td>${fmt.pct(a.ci[0])} to ${fmt.pct(a.ci[1])}</td><td>${fmt.pct(b.pct)} (${fmt.num(b.k)})</td><td>${fmt.pct(b.ci[0])} to ${fmt.pct(b.ci[1])}</td></tr>`; }).join("") + "</tbody>";
 }
 /* Fill every element with data-v="path.to.value" (and optional data-f="pct|pts|num"). */
 function fillData(D, root = document) {
@@ -41,3 +41,18 @@ function fillData(D, root = document) {
     el.textContent = el.dataset.f ? fmt[el.dataset.f](v) : v;
   });
 }
+/* Light and dark themes. The page head sets data-theme before drawing (from the saved choice, else the computer's
+   setting); this wires up the switch in the top bar and follows the computer's setting until the reader picks one. */
+(function () {
+  const root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)");
+  const saved = () => { try { return localStorage.getItem("theme"); } catch (e) { return null; } };
+  const show = () => document.querySelectorAll(".theme").forEach(b => { b.textContent = root.dataset.theme === "dark" ? "Light theme" : "Dark theme"; b.removeAttribute("aria-pressed"); });
+  mq.addEventListener("change", () => { if (!saved()) { root.dataset.theme = mq.matches ? "dark" : "light"; show(); } });
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".theme"); if (!b) return;
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (err) {}
+    show(); dispatchEvent(new Event("themechange"));
+  });
+  show();
+})();

@@ -2,85 +2,112 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="only light">
+<meta name="color-scheme" content="light dark">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Animal use in new NIH grants, 2018-2026</title>
+<title>Animal use in new NIH grants, 2018-2026 | Biomedical Methods Atlas</title>
 <meta name="description" content="Method, results and limits: how many new NIH grants to outside researchers planned to use live animals, fiscal years 2018 to 2026.">
 <link rel="canonical" href="{{SITE}}brief.html">
-<link rel="stylesheet" href="style.css?v=1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Biomedical Methods Atlas">
+<meta property="og:title" content="Animal use in new NIH grants, 2018-2026 | Biomedical Methods Atlas">
+<meta property="og:description" content="Method, results and limits: how many new NIH grants to outside researchers planned to use live animals, fiscal years 2018 to 2026.">
+<meta property="og:url" content="{{SITE}}brief.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site"><div class="in"><a class="brand" href="index.html">Animal use in NIH grants</a>
-<nav class="main" aria-label="Site"><a href="index.html">Home</a><a href="explorer.html">Explorer</a><a href="brief.html" aria-current="page">Brief</a></nav></div></header>
-<main id="main"><div class="in" style="padding-top:32px">
+<header class="site"><div class="in"><a class="brand" href="index.html">Biomedical Methods Atlas</a>
+<nav class="main" aria-label="Site"><a href="index.html">Home</a><a href="explorer.html">Explorer</a><a href="brief.html" aria-current="page">Brief</a></nav>
+<form class="bar" action="explorer.html" method="get" role="search" onsubmit="event.preventDefault();location.href='explorer.html#q='+encodeURIComponent(this.q.value.trim())"><input type="search" name="q" aria-label="Search grants" placeholder="Search grants"><button type="submit">Search</button></form><button class="theme" type="button" title="Switch between light and dark">Dark theme</button></div></header>
+<div class="indep"><div class="in">Independent project, not affiliated with NIH or FDA.</div></div>
+<main id="main" class="in page">
 <h1>Animal use in new NIH grants, 2018-2026</h1>
 <p class="answer">We asked whether new NIH grants to outside researchers are planning less work with live animals. So far they are not: <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> of new grants planned to use live animals in fiscal year 2018 and <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span> in 2026, which is no clear change. The main limit is that each grant was labeled from its public summary, which doesn't always mention every method, so some labels are wrong.</p>
 
-<section class="blk" id="found" style="padding-top:20px">
-<h2>What we found</h2>
-<p>The share of new grants that planned to use live animals stayed between <span data-v="live_animals_range.min" data-f="pct"></span> and <span data-v="live_animals_range.max" data-f="pct"></span> in every year from 2018 to 2026. Differences are calculated before rounding. The change from 2018 to 2026 was <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>).</p>
+<div class="cols left">
+<div><nav class="toc" aria-label="Contents"><p>Contents</p><ol>
+<li><a href="#found">Live animals stayed level; lab-grown models rose</a></li>
+<li><a href="#group">Which grants we counted</a></li>
+<li><a href="#method">How the labels were made</a></li>
+<li><a href="#accuracy">How accurate the labels are</a></li>
+<li><a href="#limits">What this can't tell you</a></li>
+<li><a href="#data">Data, code and citation</a></li>
+</ol></nav></div>
+<article>
+<section id="found">
+<h2>Live animals stayed level; lab-grown models rose</h2>
+<p>The share of new grants that planned to use live animals stayed between <span data-v="live_animals_range.min" data-f="pct"></span> and <span data-v="live_animals_range.max" data-f="pct"></span> in every year from 2018 to 2026. Differences are calculated before rounding. The change from 2018 to 2026 was <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>). A 95% interval is the range the true value probably falls in.</p>
 <p>From <span data-v="live_animals_range.min_year"></span>, the lowest year, to 2026 the share rose <span data-v="change.live_animals_2024_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.live_animals_2024_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2024_2026.ci.1" data-f="pts"></span>). Our checks can't confirm a change this small, so we don't treat it as a trend.</p>
 <p>Grants that planned to use lab-grown models rose from <span data-v="by_year.2018.lab_based.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.lab_based.pct" data-f="pct"></span> in 2026, up <span data-v="change.lab_based_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.lab_based_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.lab_based_2018_2026.ci.1" data-f="pts"></span>). This label is less accurate than the live-animal label (see below), so read the exact shares with care.</p>
 <figure>
-<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span><span class="note">Shaded: 95% interval</span></div>
+<figcaption><b>Figure 1.</b> Share of new grants that plan to use live animals or lab-grown models, by fiscal year. Shaded bands show the 95% intervals.</figcaption>
+<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span></div>
 <svg class="chart" id="chart" role="img"></svg>
 </figure>
-<div class="scroll"><table id="tb"></table></div>
-<h3>The four kinds of lab-grown model</h3>
-<p>A grant can name more than one.</p>
-<div class="scroll"><table id="tm"></table></div>
+<figure><figcaption><b>Table 1.</b> The numbers behind Figure 1. Shares are out of grants with a label.</figcaption><div class="scroll"><table id="tb"></table></div></figure>
+<figure><figcaption><b>Table 2.</b> The four kinds of lab-grown model, first and last year. A grant can name more than one.</figcaption><div class="scroll"><table id="tm"></table></div></figure>
 </section>
 
-<section class="blk" id="group">
+<section id="group">
 <h2>Which grants we counted</h2>
-<p>All new grants that NIH awarded to outside researchers in fiscal years 2018 to 2026, as listed in NIH RePORTER on {{COLLECTED}}: <span data-v="total_grants" data-f="num"></span> grants. "New" means first-time grants, not renewals, continuing years or sub-projects. A fiscal year runs from October to September.</p>
-<p>We left out NIH's own labs (intramural projects) and grants from other agencies listed in RePORTER, such as the VA, FDA, CDC and AHRQ. <span id="unl"></span> grants have no label because the labeling model gave no usable answer, so the shares are out of <span data-v="total_labeled" data-f="num"></span> grants. We count grants, not dollars.</p>
+<p>All new grants that NIH awarded to outside researchers in fiscal years 2018 to 2026, as listed in NIH RePORTER on {{COLLECTED}}: <span data-v="total_grants" data-f="num"></span> grants. Not covered: renewals and continuing payments, projects in NIH's own labs, other funders (including other agencies listed in RePORTER, such as the VA, FDA, CDC and AHRQ), and applications that weren't funded. Supplements, transfers to a new organization and sub-projects of large grants are also left out. A fiscal year runs from October to September.</p>
+<p><span id="unl"></span> grants have no label because the labeling software gave no usable answer, so the shares are out of <span data-v="total_labeled" data-f="num"></span> grants. We count grants, not dollars.</p>
 </section>
 
-<section class="blk" id="method">
+<section id="method">
 <h2>How the labels were made</h2>
-<p>AI assisted with the labeling: a language model (Claude Haiku 5.5, from Anthropic) read each grant's title and public summary and applied a written rubric (<a href="{{REPO}}/blob/main/RUBRIC.md">RUBRIC.md</a>, version 4). The labels describe the planned work, not methods a summary only mentions as background.</p>
+<p>AI helped label the grants, and a sample was checked by hand. An AI language model (Claude Haiku 5.5, from Anthropic) read each grant's title and public summary and followed <a href="{{REPO}}/blob/main/RUBRIC.md">written labeling rules</a>. The labels describe the planned work, not methods a summary mentions only as background. A second AI reading was used to re-check the lab-grown model label (see <a href="#accuracy">How accurate the labels are</a>).</p>
 <p>A grant counts as planning to use live animals if its planned work includes experiments on living vertebrates other than people, such as mice, rats, fish, pigs or monkeys. Insects and worms don't count.</p>
 <p>A grant counts as planning to use lab-grown models if its planned work names organoids, organ chips, cells made from induced pluripotent stem cells (iPSCs), or engineered or bioprinted tissue. These can be made from human or animal cells.</p>
 </section>
 
-<section class="blk" id="accuracy">
+<section id="accuracy">
 <h2>How accurate the labels are</h2>
 <h3>Live animals</h3>
-<p>Two people, one of them the author, labeled 100 randomly chosen grants together, agreeing on each label, without seeing the model's labels. Their labels are one set, not two independent checks.</p>
-<p>Before review, the model's live-animal label matched theirs on <span data-v="check_live_animals.blind"></span> of 100 grants. The author then re-reviewed the disagreements with the model's label in view. After that, they matched on <span data-v="check_live_animals.after"></span> of 100. The second figure is probably too generous, because the model's answer was visible.</p>
-<p>In the blind labels, the model marked live animals on <span data-v="check_live_animals.model_yes_hand_no"></span> grants where the reviewers found none, and missed <span data-v="check_live_animals.model_no_hand_yes"></span>. So the model may count live-animal use a little too often. The 100 grants were drawn from all new NIH grants, so <span data-v="check_live_animals.outside_group"></span> of them fall outside the group this site reports on.</p>
+<p>Two people, one of them the author, labeled 100 randomly chosen grants together, agreeing on each label, without seeing the software's labels. Their labels are one set, not two independent checks.</p>
+<p>Before review, the software's live-animal label matched theirs on <span data-v="check_live_animals.blind"></span> of 100 grants. The author then re-reviewed the disagreements with the software's label in view. After that, they matched on <span data-v="check_live_animals.after"></span> of 100. The second figure is probably too generous, because the software's answer was visible.</p>
+<p>In the blind labels, the software marked live animals on <span data-v="check_live_animals.model_yes_hand_no"></span> grants where the reviewers found none, and missed <span data-v="check_live_animals.model_no_hand_yes"></span>. So the software may count live-animal use a little too often. The 100 grants were drawn from all new NIH grants, so <span data-v="check_live_animals.outside_group"></span> of them are not in the group this site reports on (for example, projects in NIH's own labs).</p>
 <h3>Lab-grown models</h3>
-<p>This label has no full hand check. A second, separate AI reading looked at <span data-v="check_lab_based.second_reading_total"></span> grants. <span data-v="check_lab_based.drawn_lab"></span> of them were drawn from grants the model marked as planning lab-grown models, half from 2018 to 2020 and half from 2024 to 2026. The author judged by hand each of the <span data-v="check_lab_based.judged_by_hand"></span> of those where the two readings disagreed. <span data-v="check_lab_based.not_lab_checked"></span> were grants the model didn't mark. The other <span data-v="check_lab_based.other_marked"></span> were drawn for a separate check and were also marked as lab-grown models; we left them out because they were drawn a different way.</p>
-<p>In the end, the label held up for <span data-v="check_lab_based.early.confirmed.k"></span> of <span data-v="check_lab_based.early.confirmed.n"></span> grants from 2018 to 2020 (95% interval <span data-v="check_lab_based.early.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.early.confirmed.ci.1" data-f="pct"></span>) and <span data-v="check_lab_based.recent.confirmed.k"></span> of <span data-v="check_lab_based.recent.confirmed.n"></span> from 2024 to 2026 (<span data-v="check_lab_based.recent.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.recent.confirmed.ci.1" data-f="pct"></span>). Among the <span data-v="check_lab_based.not_lab_checked"></span> grants the model didn't mark, the second reading found <span id="nolab"></span> that should have been marked; no person checked those.</p>
+<p>This label has no full hand check. A second AI reading looked at <span data-v="check_lab_based.second_reading_total"></span> grants. <span data-v="check_lab_based.drawn_lab"></span> of them were grants the software marked as planning lab-grown models, half from 2018 to 2020 and half from 2024 to 2026. Where the two readings disagreed, the author judged by hand: <span data-v="check_lab_based.judged_by_hand"></span> grants. <span data-v="check_lab_based.not_lab_checked"></span> were grants the software didn't mark. The other <span data-v="check_lab_based.other_marked"></span> were drawn for a separate check and were also marked as lab-grown models; we left them out because they were drawn a different way.</p>
+<p>In the end, the label held up for <span data-v="check_lab_based.early.confirmed.k"></span> of <span data-v="check_lab_based.early.confirmed.n"></span> grants from 2018 to 2020 (95% interval <span data-v="check_lab_based.early.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.early.confirmed.ci.1" data-f="pct"></span>) and <span data-v="check_lab_based.recent.confirmed.k"></span> of <span data-v="check_lab_based.recent.confirmed.n"></span> from 2024 to 2026 (<span data-v="check_lab_based.recent.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.recent.confirmed.ci.1" data-f="pct"></span>). Among the <span data-v="check_lab_based.not_lab_checked"></span> grants the software didn't mark, the second reading found <span id="nolab"></span> that should have been marked; no person checked those.</p>
 <p>So <span id="nheld"></span> of the <span data-v="check_lab_based.drawn_lab"></span> labels didn't hold up, at a similar rate in both periods. The true shares are probably lower than shown. Because the error rate was similar in both periods, label errors alone are unlikely to explain the rise, but its exact size is uncertain.</p>
+<h3>AI use in the research</h3>
+<p>The explorer can filter grants by whether the planned work uses AI or machine learning. In a blind hand check, <span data-v="check_ai.confirmed"></span> of <span data-v="check_ai.marked"></span> grants labeled AI were confirmed, and none were missed among <span data-v="check_ai.others"></span> others, so the true share is probably somewhat lower. We make no claim about how AI use changed over time.</p>
+<h3>What had no hand check</h3>
+<p>The kind of animal named (mouse, rat, zebrafish, monkey or other primate, other vertebrate) had no hand check. Lab-grown models had only the partial re-check above. The disease area was compared in the same 100-grant check as the live-animal label: it matched on <span data-v="check_disease.match"></span> of <span data-v="check_disease.n"></span>. Institute, organization, state and first-year funding come from NIH's records, not from our labels.</p>
 </section>
 
-<section class="blk" id="limits">
-<h2>Limits</h2>
+<section id="limits">
+<h2>What this can't tell you</h2>
 <ul>
 <li>Summaries don't always mention every method. Work a summary leaves out is missed, and vague summaries can be labeled wrongly.</li>
+<li>Some summaries don't name an animal. In those cases, the label may be inferred from the type of research described.</li>
 <li>A change over time doesn't show what caused it. NIH announced changes to how it weighs animal and human-based research in 2025. This snapshot doesn't test whether those changes had any effect.</li>
 <li>Grants that start late in the fiscal year (July to September) plan to use live animals less often, in every year. Comparing parts of a year can mislead.</li>
-<li>"Lab-grown models" follows the rubric: cells made from iPSCs count, cells from embryonic or adult stem cells don't. When judging the disagreements, the author also counted cells from embryonic stem cells.</li>
+<li>"Lab-grown models" follows our written rules: cells made from iPSCs count, cells from embryonic or adult stem cells don't. When judging the disagreements, the author also counted cells from embryonic stem cells.</li>
 <li>We don't report grants that use animals alone versus animals with other methods, because that label is less reliable.</li>
 <li>The data are as listed in NIH RePORTER on {{COLLECTED}}. NIH can add or correct grants later.</li>
 </ul>
 </section>
 
-<section class="blk" id="data">
+<section id="data">
 <h2>Data, code and citation</h2>
-<p>This is a finished snapshot. It won't be updated. The code (MIT license), the labels and these results (CC BY 4.0) are at <a href="{{REPO}}">github.com/aodhangit/nams-funding-tracker</a>.</p>
-<p>Cite as: Kawakyu-O'Connor, A. (2026). <i>Animal use in new NIH grants, 2018-2026</i> [data and code]. {{REPO}}</p>
+<p>The code (MIT license), the labels and these results (CC BY 4.0) are at <a href="{{REPO}}">github.com/aodhangit/biomedical-methods-atlas</a>.</p>
+<div class="cite"><h3>Cite this page</h3>
+<p id="cite">Kawakyu-O'Connor, A. (2026). <i>Animal use in new NIH grants, 2018-2026</i>. Biomedical Methods Atlas [data and code]. {{REPO}}</p>
+<button class="btn2" type="button" id="copy">Copy citation</button> <span class="note" id="copied" aria-live="polite"></span></div>
 </section>
-</div></main>
+</article>
+</div>
+</main>
 <footer class="site"><div class="in">
-<p>An independent project by Aodhan Kawakyu-O'Connor. Not affiliated with NIH or FDA. Data from NIH RePORTER, collected {{COLLECTED}}.</p>
-<p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a> (MIT and CC BY 4.0).</p>
+<p>Biomedical Methods Atlas is an independent project by Aodhan Kawakyu-O'Connor. Not affiliated with NIH or FDA. Data from NIH RePORTER, collected {{COLLECTED}}.</p>
+<p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=9"></script>
 <script>
 fillData(D);
 document.getElementById("unl").textContent = fmt.num(D.total_grants - D.total_labeled);
@@ -92,6 +119,15 @@ const y0 = D.years[0], yn = D.years[D.years.length - 1], A = D.by_year[y0], B = 
 const cell = (r, i) => { const k = r.lab_methods[Object.keys(r.lab_methods)[i]]; return `${fmt.num(k)} (${fmt.pct(100 * k / r.labeled)})`; };
 document.getElementById("tm").innerHTML = `<thead><tr><th scope="col">Lab-grown model</th><th scope="col">${y0}</th><th scope="col">${yn}</th></tr></thead><tbody>`
   + D.meta.lab.map((n, i) => `<tr><th scope="row">${fmt.cap(n)}</th><td>${cell(A, i)}</td><td>${cell(B, i)}</td></tr>`).join("") + "</tbody>";
+const links = [...document.querySelectorAll("nav.toc a")], secs = links.map(a => document.querySelector(a.getAttribute("href")));
+const spy = () => { let i = 0; secs.forEach((s, j) => { if (s.getBoundingClientRect().top < 140) i = j; });
+  if (innerHeight + scrollY >= document.body.scrollHeight - 4) i = secs.length - 1;
+  links.forEach((a, j) => { a.classList.toggle("on", j === i); if (j === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }); };
+addEventListener("scroll", spy, {passive: true}); spy();
+document.getElementById("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(document.getElementById("cite").textContent); document.getElementById("copied").textContent = "Copied."; }
+  catch { document.getElementById("copied").textContent = "Select the text above to copy it."; }
+});
 </script>
 </body>
 </html>

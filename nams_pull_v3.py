@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NAMs Tracker - step 5: full data pull
+Biomedical Methods Atlas - step 5: full data pull
 -------------------------------------
 Adds to v2:
   1. Every year FY2018-FY2026 (matched grants), not just FY2024 and FY2026.
@@ -246,7 +246,7 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     rng = random.Random(SEED)
     summary = {}
-    print("NAMs tracker v3 - all years, disease categories, random sample (about 10-15 min)\n")
+    print("Biomedical Methods Atlas pull v3 - all years, disease categories, random sample (about 10-15 min)\n")
     for y in YEARS:
         t0 = time.time()
         sys.stdout.write("  FY%d  matched ..." % y)

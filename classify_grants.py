@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NAMs Tracker - step 3: classify grants with Claude
+Biomedical Methods Atlas - step 3: classify grants with Claude
 --------------------------------------------------
 Reads data/classify_sample.csv (or any CSV from nams_pull_v2.py) and asks Claude
 to label each grant by its MAIN method, following RUBRIC.md.

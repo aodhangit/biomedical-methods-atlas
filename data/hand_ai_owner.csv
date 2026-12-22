@@ -1,0 +1,61 @@
+appl_id,reviewer,uses_ai,computer_model,my_confidence,notes
+11039754,owner,yes,yes,medium,Planned work uses AI-assisted structure and docking (predicts structure/interactions beyond analyzing study data).
+10859896,owner,no,no,medium,"ML-based design strategies are only mentioned as prior optimization/background (""benefits from... over the last 4 years""), not explicitly in the planned aims."
+11010599,owner,no,no,high,"False positive on ""neural networks"" — refers to biological brain circuits in the SCN/Drosophila, not AI/ML."
+11405809,owner,no,no,high,Single-site clinical trial evaluating a PET tracer ([18F]Enigma-4R) in 40 participants. No AI/ML or computational modeling mentioned.
+9881130,owner,no,no,high,"False positives on ""neural networks"" (biological brain networks via rs-fMRI/DTI) and ""predicts"" (cognitive tests). No AI/ML or computational modeling."
+11421221,owner,no,no,high,"False positive on ""neural networks"" (biological peripheral/cancer-associated nerves). Abstract explicitly notes computational models are not used because they don't capture the multisystem physiology."
+11445339,owner,yes,no,high,"Explicitly uses ML/AI algorithms (CYCLOPS, TimeMachine) and an LLM literature-mining framework on transcriptomic datasets; no standalone biological simulation model."
+11304721,owner,yes,yes,high,"Uses in silico DL-REFLECT (deep learning) and VirtualCellTherapy to predict cancer patient responses, plus agent-based models for cell therapy dynamics."
+11313586,owner,yes,no,high,Develops and validates EchoGPT (multimodal LLM-aligned ultrasound encoder) for POCUS/echo image interpretation; no standalone biological simulation model.
+10066004,owner,no,no,high,"Conference grant (not a research study); mentions an ""Artificial Intelligence, Machine Learning and Big data"" session and computational approaches, not planned AI/ML or modeling work by the grant."
+10676479,owner,no,no,medium,"Mentions an MHC class I neoantigen prioritization model from prior work, but does not specify AI/ML; planned work is mainly tumor/skin profiling and mouse vaccine studies."
+10359882,owner,no,no,high,"Human cerebellar neuromodulation + behavioral tasks + fMRI in ASD and neurotypical adults; ""neural networks"" refers to biological brain circuits. No AI/ML or computer modeling."
+10944470,owner,yes,no,high,"Uses supervised/unsupervised ML (decision trees, clustering) for individualized deprescribing rules on EHR/Medicare data; no standalone biological simulation model."
+10496202,owner,no,no,medium,Uses computational psychiatry (EEA) and multivariate predictive modeling (brain basis set) on study fMRI/behavioral data; no AI/ML or standalone biological simulation.
+10068081,owner,no,no,high,"False positive on ""neural network"" (biological EC-hippocampal brain circuits). Uses APP knock-in mice, electrophysiology, and optogenetics; no AI/ML or computer modeling."
+11042610,owner,yes,yes,high,WP4 explicitly trains AI-based algorithms to predict and design TCR-pMHC interactions as a core modeling/design line of work.
+10525756,owner,no,no,medium,"Machine learning is only listed under K23 career-development training goals, not in the 3 research aims; risk tool is clinical biomarker validation."
+10282846,owner,no,no,high,"False positive on ""neural network"" (biological brain circuits). Human intracranial EEG and amygdala DBS study; no AI/ML or computer modeling."
+10191781,owner,yes,no,high,Aim 1 explicitly uses a pan-disease machine-learning approach to identify genes associated with methylation dysregulation; no standalone biological simulation model.
+10453350,owner,no,no,high,Double-blind placebo-controlled cross-over MEG/EEG study (n=20) using source analysis on biological working memory networks. No AI/ML or computer modeling.
+10018290,owner,yes,no,high,Aim 1 explicitly develops ML-based predictive models for glaucoma progression risk on EHR/BP data; no standalone biological simulation model.
+10919372,owner,no,no,high,SBIR hardware/microfluidics commercialization grant for the AcoustoDrop acoustofluidic liquid-handling platform; no AI/ML or biological computer modeling.
+10526658,owner,yes,no,high,Aim 2 explicitly employs trained ML algorithms to isolate marmoset gaze patterns from its own behavioral data; no standalone biological simulation model.
+10425902,owner,no,no,high,"False positives on ""neural networks"", ""predicted"", and ""modeling"" (biological circuits, ligand-receptor pairs, cerebral organoids, and murine models)."
+10031538,owner,no,no,high,"Pure molecular biology/assay engineering grant (synthetic assembly cloning, luciferase reporters, quenchers, pathway readouts). No AI/ML or computer modeling."
+9821055,owner,yes,no,high,Aim 1 explicitly uses a machine learning approach to improve predictive models of SCI mobility from rehab/sensor data; no standalone biological simulation model.
+10462257,owner,yes,no,high,Uses a UNET convolutional neural network to detect tau tangles in histology images; registration/varifold correlation analyzes the study's own imaging data.
+11367770,owner,no,no,high,"Wet-lab cerebral organoid study (folate/B12 media conditions, WGBS, transcriptomics, proteomics, MEA); ""neural networks"" refers to biological organoid circuits."
+11000697,owner,no,no,high,"Conference travel/symposia grant; symposium (1) merely mentions ""Augmented Artificial Intelligence in Toxicology Metabolism Prediction"" as a conference topic, not planned grant research."
+10055272,owner,no,no,medium,"Machine learning is only mentioned as a training goal (""expand upon her knowledge""), not in the 3 proposed aims; no standalone computer model."
+11024574,owner,yes,yes,high,"Builds an integrative ML framework (computer vision, graph neural networks) and a generalizable computational framework for developmental self-organization and tissue design."
+9810625,owner,no,no,high,"Secondary analysis of ImmPort vaccine gene-expression data using ontology-based integration, statistical methods, and Reactome/Cytoscape visualization; no AI/ML or computer model."
+11430899,owner,yes,no,high,Explicitly leverages NLP and LLMs to develop/validate EHR screening tools; pragmatic CDS trial analyzes its own clinical data rather than running a standalone biological simulation.
+10284721,owner,yes,no,high,"Aim 1 explicitly retrains and validates an ML mortality-risk algorithm on EHR/patient-generated data; Aim 3 integrates predictions in a clinical trial, not a standalone biological simulation."
+11201623,owner,no,no,high,"AI is only mentioned as a broad/training context (""As biology undergoes a transformative integration with data science and artificial intelligence methodologies""); no ML or standalone computer model."
+10725231,owner,yes,no,high,Aim 3 explicitly develops an AI-based algorithm (ML/NLP) to expedite PHPT diagnosis from Duke EHR data; no standalone biological simulation model.
+11049676,owner,yes,no,high,Aim 1 validates and adapts an existing deep learning CAC algorithm (self-supervised DL on CT scans); no standalone biological simulation model.
+11071824,owner,yes,no,high,Aim 2 develops 3D segmentation AI algorithms for surgical OCT guidance; no standalone biological simulation model.
+9931858,owner,no,no,medium,"Experimental Drosophila/mouse stem cell study; ""mathematical modeling"" is mentioned alongside genetics and quantitative imaging for niche competition, not clearly a standalone computer simulation."
+11102774,owner,no,no,high,"Equipment purchase grant; ""AI-enhanced image reconstruction"" is only a built-in scanner feature mentioned in passing, not planned AI/ML research or a computer model."
+10882256,owner,no,no,high,"Wet-lab HIV drug-resistance assay development and validation (H2B-mRFP infectivity assay, lymphocytes, RAMs); ""AI"" only appears in NOT-AI-21-056."
+11366548,owner,yes,yes,high,Aim 1/2 use transformer deep learning and fine-tuned protein language models; Aim 3 performs graph-based structural modeling and in silico docking against autoantigen panels
+10226643,owner,no,no,high,Ancillary blood-collection study using RRBS and RNA-Seq to test racial and environmental associations with DNAm/gene expression; no AI/ML or computer model.
+9672795,owner,no,no,high,"Observational biomarker/neuroimaging study evaluating vision, olfaction, and hearing measures against AD pathology and decline; no AI/ML or computer model."
+11008802,owner,yes,no,high,Develops a prototype conversational AI assistant with a virtual avatar for ADRD caregiver support; no standalone biological simulation model.
+11230184,owner,yes,no,medium,"Explicitly plans ""large-scale electrophysiology and machine learning"" and restoration algorithms; categorization models are fit to/validated on the study's own cortical & behavioral data."
+11291613,owner,yes,yes,high,Aim 2 uses ML to generate spiking neuron network models of GC dynamics that make testable optogenetic perturbation predictions (tested in Aim 3).
+10751964,owner,yes,no,high,"Aims 1–2 use medical concept embeddings, clustering, and time-series clustering on EHR trajectories; no standalone biological simulation model."
+9817702,owner,no,no,high,"Purely experimental biochemical, biophysical, cellular, and lipidomics study of Drp1 and MitoPLD; no AI/ML or computer model."
+9440510,owner,yes,no,high,"Uses Random Forest, Gradient Boosted Tree, and Ensemble Learning Decision Tree models on NY PO/ED/hospital data; no standalone biological simulation model."
+9836130,owner,no,no,high,Developmental fMRI/IFN-g study using reinforcement learning models to fit participant choice data; no AI/ML or standalone biological simulation model.
+10878352,owner,no,no,high,"Experimental mouse genetics, fluorescent dopamine sensors, calcium imaging, and behavioral assays; ""models"" refers only to conceptual/background models of dopamine function."
+11016662,owner,no,no,high,Bioethics/informed-consent survey and educational materials study; AI is only mentioned as background context.
+10403206,owner,no,no,high,"Multi-regional RCT testing the Parenting in 2 Worlds intervention, moderators, and mediators; ""AI"" stands for American Indian throughout."
+11160294,owner,no,no,high,"U19 CBPR/cancer-equity partnership (smoking cessation, screening navigation, pilot grants, cores); no AI/ML or computer model."
+11391749,owner,unclear,no,medium,"GeMM (""generative prior with multi-dynamic modeling"") is an unsupervised CMR image-reconstruction framework validated on digital cardiac phantoms and patients; no standalone biological simulation model."
+9887046,owner,no,no,high,"Observational/longitudinal cohort study (n=562) testing associations of Mediterranean diet with brain reserve, brain maintenance, and cognitive reserve; no AI/ML or computer model."
+9524203,owner,no,no,high,"Autopsy digital pathology staging (Aim 1), longitudinal MRI/tau-PET with graph theory (Aim 2), and targeted FTLD-tau SNP analysis (Aim 3); no AI/ML or computer model."
+11202774,owner,no,no,high,"Experimental Plasmodium lipid-uptake, proximity biotinylation, in vivo/in vitro characterization, and human cell-line assays; ""structural lipid interacting pocket predictor"" is not specified as AI/ML or a standalone simulation model."
+11436453,owner,yes,no,high,"Explicitly applies AI/ML to MA claims, prescribing, and regulatory data (Aims 1–2) with AI/ML mentorship; no standalone biological simulation model."

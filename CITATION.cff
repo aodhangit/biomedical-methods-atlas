@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below."
-title: "Animal use in new NIH grants, 2018-2026"
+title: "Biomedical Methods Atlas: How new US-funded medical research gets done, 2018–2026"
 type: dataset
 version: "1.0"
 date-released: "2026-12-22"
@@ -11,8 +11,8 @@ abstract: >-
   A finished snapshot of how many new NIH grants to outside researchers planned
   to use live animals, and lab-grown models, in fiscal years 2018 to 2026.
   Grants are from NIH RePORTER (collected 22 December 2026) and were labeled
-  from their public summaries against a published rubric, with AI assistance,
-  and checked against hand labels.
+  from their public summaries with AI help, following published labeling rules,
+  and a sample was checked by hand.
 keywords:
   - NIH
   - animal research
@@ -20,5 +20,5 @@ keywords:
 license:
   - MIT
   - CC-BY-4.0
-repository-code: "https://github.com/aodhangit/nams-funding-tracker"
-url: "https://aodhangit.github.io/nams-funding-tracker/"
+repository-code: "https://github.com/aodhangit/biomedical-methods-atlas"
+url: "https://aodhangit.github.io/biomedical-methods-atlas/"

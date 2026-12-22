@@ -8,8 +8,10 @@ Reads   data/awards/new_awards_fy<YEAR>.csv   every new NIH RePORTER grant (awar
         data/labels_*_claude-haiku-5-5_v4.csv  rubric v4 labels (matched, random-sample and all-grants runs; later wins)
         data/hand_labels_v4_two_people.csv     the 100-grant blind check
         results/ai2_judged_scored.json         lab-based re-check (score_ai2_judged.py)
+        data/hand_ai_owner.csv                 the 60-grant blind check of the AI label
 Writes  results/summary.json                   every number the pages show
-        docs/data/grants_fy<YEAR>.json          the explorer's grants, one file per fiscal year
+        docs/data/grants_newest.json            the explorer's grants for the newest fiscal year, plus lookup tables
+        docs/data/grants_older.json             the explorer's grants for the other fiscal years
         docs/index.html, brief.html, explorer.html   from docs/*_template.html (__DATA__ and {{...}} filled in)
 
 Group: new NIH grants to outside researchers (extramural), fiscal years 2018-2026. Left out: NIH's own labs
@@ -28,14 +30,25 @@ DOCS = os.path.join(HERE, "docs")
 YEARS = list(range(2018, 2027))
 RUBRIC = "v4"
 COLLECTED = "2026-12-22"          # date the grant lists were pulled from NIH RePORTER
-SITE = "https://aodhangit.github.io/nams-funding-tracker/"
-REPO = "https://github.com/aodhangit/nams-funding-tracker"
+SITE = "https://aodhangit.github.io/biomedical-methods-atlas/"
+REPO = "https://github.com/aodhangit/biomedical-methods-atlas"
 ANIMAL = {"ANIMAL_ONLY", "MIXED"}
 HAND_RENAME = {"NAM_PRIMARY": "NON_ANIMAL", "ANIMAL_PRIMARY": "ANIMAL_ONLY"}
 LAB = ["organoid", "organ_chip", "ipsc", "engineered_tissue"]
 LAB_NAMES = {"organoid": "organoids", "organ_chip": "organ chips", "ipsc": "iPSC-derived cells",
              "engineered_tissue": "engineered tissue"}
-ANIMAL_TYPES = ["mouse", "rat", "zebrafish", "nonhuman_primate", "other"]
+ANIMAL_TYPES = ["mouse", "rat", "zebrafish", "nonhuman_primate", "other"]   # any other value named (rabbit, dog...) counts as "other"
+STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+          "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii",
+          "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
+          "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi",
+          "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey",
+          "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
+          "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
+          "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington",
+          "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming", "PR": "Puerto Rico", "GU": "Guam",
+          "VI": "U.S. Virgin Islands", "AS": "American Samoa", "MP": "Northern Mariana Islands", "FM": "Micronesia",
+          "MH": "Marshall Islands", "PW": "Palau"}
 NON_NIH = {"VA", "FDA", "NIOSH", "CDC", "AHRQ", "HRSA", "SAMHSA", "ACF", "IHS", "EPA", "NSF",
            "NCCDPHP", "NCIPC", "NCHHSTP", "NCIRD", "NCEZID", "NCEH", "NCBDDD", "NCHS", "ATSDR", "GHC", "CGH",
            "CSELS", "OPHPR", "ONDIEH", "OID", "OSTLTS", "NCPDCID", "NCZVED", "COTPER"}
@@ -204,6 +217,8 @@ def main():
         v["n"] += 1; v["blind"] += hb == m; v["after"] += ha == m; v["model_yes"] += m; v["hand_yes"] += hb
         v["model_yes_hand_no"] += m and not hb; v["model_no_hand_yes"] += hb and not m
     in_group = {r["appl_id"] for y in YEARS for r in grants[y]}
+    summary["check_disease"] = {"n": len(hand), "match": sum(clean_disease(h["disease_area"]) == clean_disease(L[h["appl_id"]]["disease_area"])
+                                                            for h in hand)}
     v["outside_group"] = sum(1 for h in hand if h["appl_id"] not in in_group)
     summary["check_live_animals"] = {**v, "blind_share": share(v["blind"], v["n"]),
                                      "after_share": share(v["after"], v["n"])}
@@ -220,29 +235,56 @@ def main():
     summary["check_lab_based"]["other_marked"] = sum(1 for r in key if r["group"] != "LAB" and r["appl_id"] in L and lab_methods(L[r["appl_id"]]))
     summary["check_lab_based"]["not_lab_found_any"] = sum(summary["check_lab_based"][p]["not_lab_found"]["n"] - summary["check_lab_based"][p]["not_lab_found"]["k"] for p in ("early", "recent"))
 
+    # The 60-grant blind check of the AI label: 30 the software marked AI, 30 it did not
+    ha = list(csv.DictReader(open(os.path.join(DATA, "hand_ai_owner.csv"), newline="")))
+    yes = [h for h in ha if L[h["appl_id"]]["uses_ai_ml"] == "yes"]
+    rest = [h for h in ha if L[h["appl_id"]]["uses_ai_ml"] != "yes"]
+    summary["check_ai"] = {"marked": len(yes), "confirmed": sum(h["uses_ai"] == "yes" for h in yes),
+                           "others": len(rest), "missed": sum(h["uses_ai"] == "yes" for h in rest)}
+
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     json.dump(summary, open(os.path.join(HERE, "results", "summary.json"), "w"), indent=1)
 
-    # Explorer data, one file per year
+    # Explorer data: two column files (newest year first, so it can show while the rest loads). No abstracts or notes.
     os.makedirs(os.path.join(DOCS, "data"), exist_ok=True)
+    for f in glob.glob(os.path.join(DOCS, "data", "grants_fy*.json")):
+        os.remove(f)
     dis_keys = list(DISEASE_AREAS)
-    for y in YEARS:
-        orgs, oi, rows = [], {}, []
-        for r in sorted(grants[y], key=lambda r: (r.get("project_start_date") or "", r["appl_id"]), reverse=True):
-            lab = L.get(r["appl_id"])
-            org = nice_org(r["org"]) if r["org"] else ""
-            if org not in oi:
-                oi[org] = len(orgs); orgs.append(org)
-            amt = int(float(r["award_amount"])) if r["award_amount"] else None
-            if lab:
-                at = [t for t in ANIMAL_TYPES if t in (lab.get("animal_types") or "").split(";")] if uses_animals(lab) else []
-                rows.append([r["appl_id"], r["institute"], oi[org], amt, 1 if uses_animals(lab) else 0,
-                             [LAB.index(m) for m in lab_methods(lab)], [ANIMAL_TYPES.index(t) for t in at],
-                             dis_keys.index(clean_disease(lab["disease_area"])), r["title"], lab["reason"]])
-            else:
-                rows.append([r["appl_id"], r["institute"], oi[org], amt, None, [], [], None, r["title"], ""])
-        json.dump({"fy": y, "orgs": orgs, "rows": rows}, open(os.path.join(DOCS, "data", "grants_fy%d.json" % y), "w"),
-                  separators=(",", ":"), ensure_ascii=False)
+    ics = sorted({r["institute"] for y in YEARS for r in grants[y]})
+    sts = sorted({r["org_state"] for y in YEARS for r in grants[y]})
+    orgs, oi = [], {}
+    def cols(year_list):
+        C = {k: [] for k in ("id", "core", "fy", "ic", "org", "st", "amt", "an", "at", "lab", "ai", "dis", "title")}
+        for y in year_list:
+            for r in sorted(grants[y], key=lambda r: (r.get("project_start_date") or "", r["appl_id"]), reverse=True):
+                lab = L.get(r["appl_id"])
+                org = nice_org(r["org"]) if r["org"] else ""
+                if org not in oi:
+                    oi[org] = len(orgs); orgs.append(org)
+                C["id"].append(int(r["appl_id"])); C["core"].append(r["core_project_num"]); C["fy"].append(y)
+                C["ic"].append(ics.index(r["institute"])); C["org"].append(oi[org]); C["st"].append(sts.index(r["org_state"]))
+                C["amt"].append(int(float(r["award_amount"])) if r["award_amount"] else None)
+                C["title"].append(r["title"]);
+                if lab:
+                    named = set((lab.get("animal_types") or "").split(";")) - {""}
+                    at = sum(1 << i for i, t in enumerate(ANIMAL_TYPES)
+                             if (t in named if t != "other" else bool(named - set(ANIMAL_TYPES[:4])))) if uses_animals(lab) else 0
+                    C["an"].append(1 if uses_animals(lab) else 0); C["at"].append(at)
+                    C["lab"].append(sum(1 << LAB.index(m) for m in lab_methods(lab)))
+                    C["ai"].append({"yes": 1, "no": 0}.get(lab["uses_ai_ml"], 2))
+                    C["dis"].append(dis_keys.index(clean_disease(lab["disease_area"])))
+                else:
+                    for k in ("an", "at", "lab", "ai", "dis"):
+                        C[k].append(None)
+        return C
+    newest = cols([YEARS[-1]]); older = cols(YEARS[-2::-1])
+    tables = {"years": YEARS, "ic": ics, "ic_names": [IC_NAMES.get(k, k) for k in ics], "st": sts,
+              "st_names": [STATES.get(k, "Outside the US or not listed") if k else "Outside the US or not listed" for k in sts],
+              "dis": [DISEASE_AREAS[k] for k in dis_keys], "dis_keys": dis_keys, "lab": [LAB_NAMES[m] for m in LAB],
+              "animals": ["Mouse", "Rat", "Zebrafish", "Monkey or other primate", "Other vertebrate"]}
+    json.dump({**tables, "orgs": orgs, "rows": newest}, open(os.path.join(DOCS, "data", "grants_newest.json"), "w"),
+              separators=(",", ":"), ensure_ascii=False)
+    json.dump({"rows": older}, open(os.path.join(DOCS, "data", "grants_older.json"), "w"), separators=(",", ":"), ensure_ascii=False)
 
     meta = {"lab": [LAB_NAMES[m] for m in LAB], "animal_types": ["mice", "rats", "zebrafish", "monkeys or other primates", "other vertebrates"],
             "disease": [DISEASE_AREAS[k] for k in dis_keys],

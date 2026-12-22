@@ -60,14 +60,21 @@ for y in S["years"]:
             bad.append((y, k))
 check(not bad, "every share equals its count divided by labeled grants")
 
-# 2. explorer files
+# 2. explorer files (grants_newest.json: newest year and lookup tables; grants_older.json: the other years)
 bad = []
+dn = json.load(open(os.path.join(ROOT, "docs", "data", "grants_newest.json")))
+do = json.load(open(os.path.join(ROOT, "docs", "data", "grants_older.json")))
+cols = {k: dn["rows"][k] + do["rows"][k] for k in dn["rows"]}
+if len({len(v) for v in cols.values()}) != 1:
+    bad.append("columns differ in length")
 for y in S["years"]:
-    d = json.load(open(os.path.join(ROOT, "docs", "data", "grants_fy%d.json" % y)))
-    rows = d["rows"]
-    got = (len(rows), sum(1 for r in rows if r[4] is not None), sum(1 for r in rows if r[4] == 1), sum(1 for r in rows if r[5]))
-    if got != fresh[y] or {r[0] for r in rows} != ids[y] or d["fy"] != y:
+    idx = [i for i, f in enumerate(cols["fy"]) if f == y]
+    got = (len(idx), sum(1 for i in idx if cols["an"][i] is not None), sum(1 for i in idx if cols["an"][i] == 1),
+           sum(1 for i in idx if cols["lab"][i]))
+    if got != fresh[y] or {str(cols["id"][i]) for i in idx} != ids[y]:
         bad.append((y, got, fresh[y]))
+if set(cols["fy"][:len(dn["rows"]["fy"])]) != {S["years"][-1]}:
+    bad.append("grants_newest.json is not only the newest year")
 check(not bad, "explorer files hold the same grants, labels and counts as the summary %s" % bad)
 
 # 3. fixed sentences
@@ -83,7 +90,7 @@ check(nheld == 9 and L["drawn_lab"] == 40, "'9 of the 40 labels didn't hold up' 
 check(L["second_reading_total"] == L["drawn_lab"] + L["not_lab_checked"] + L["other_marked"],
       "second reading: %d = %d + %d + %d" % (L["second_reading_total"], L["drawn_lab"], L["not_lab_checked"], L["other_marked"]))
 check(S["check_live_animals"]["model_yes_hand_no"] > S["check_live_animals"]["model_no_hand_yes"],
-      "'the model may count live-animal use a little too often' is right")
+      "'the software may count live-animal use a little too often' is right")
 
 # 4. README numbers
 R = open(os.path.join(ROOT, "README.md")).read()
@@ -100,7 +107,7 @@ want = [f1(S["by_year"]["2018"]["live_animals"]["pct"]) + "%", f1(S["by_year"]["
         "on %d grants" % S["check_live_animals"]["model_yes_hand_no"], "missed %d" % S["check_live_animals"]["model_no_hand_yes"],
         "%d of the 100" % S["check_live_animals"]["outside_group"],
         "%d of 20 early" % L["early"]["confirmed"]["k"], "%d of 20 recent" % L["recent"]["confirmed"]["k"],
-        "the %d of those %d" % (L["judged_by_hand"], L["drawn_lab"]), "%d were grants the model" % L["not_lab_checked"],
+        "the %d of those %d" % (L["judged_by_hand"], L["drawn_lab"]), "%d were grants the software" % L["not_lab_checked"],
         "%d grants have" % (S["total_grants"] - S["total_labeled"]), "%d of the %d grants with this label" % (nheld, L["drawn_lab"]),
         "looked at %d grants" % L["second_reading_total"], "The other %d were" % L["other_marked"],
         "Differences are calculated before rounding."]
@@ -120,9 +127,9 @@ for f in ("index.html", "brief.html", "explorer.html"):
 check(not bad, "every local link in the pages resolves %s" % bad)
 BANNED = r"\b(biology training|awards?|leverage|insights?|landscape|comprehensive|unlock|dive|shift toward|pipeline|census|NAMs Index|in silico|tracker)\b"
 bad = []
-for f in glob.glob(os.path.join(ROOT, "docs", "*_template.html")) + [os.path.join(ROOT, "docs", "site.js")]:
+for f in glob.glob(os.path.join(ROOT, "docs", "*_template.html")):
     t = re.sub(r"<(script|style)\b.*?</\1>", "", open(f).read(), flags=re.S | re.I) if f.endswith(".html") else ""
-    t = re.sub(r"<[^>]+>", " ", t).replace("nams-funding-tracker", "")
+    t = re.sub(r"<[^>]+>", " ", t).replace("biomedical-methods-atlas", "")
     bad += ["%s: %s" % (os.path.basename(f), m.group(0)) for m in re.finditer(BANNED, t, re.I)]
 check(not bad, "no banned words in page text %s" % bad)
 print("\n" + ("ALL CHECKS PASSED" if not fails else "%d CHECK(S) FAILED" % len(fails)))

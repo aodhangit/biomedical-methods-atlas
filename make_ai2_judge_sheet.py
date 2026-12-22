@@ -40,7 +40,7 @@ def main():
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     h = open(SRC).read()
     pairs = [
-        ("<title>NAMs tracker - AI check</title>", "<title>NAMs tracker - judging 19 grants</title>"),
+        ("<title>NAMs tracker - AI check</title>", "<title>Biomedical Methods Atlas - judging 19 grants</title>"),
         ('<h3 style="margin-top:0">Reviewer</h3>\n  <input type="text" id="who" value="owner" autocomplete="off">',
          '<h3 style="margin-top:0">Reviewer: owner</h3>\n  <input type="hidden" id="who" value="owner">'),
         ("<h3>2. Does it use a computer model beyond analysing its own data?</h3>",

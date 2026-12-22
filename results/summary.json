@@ -1,8 +1,8 @@
 {
  "collected": "2026-12-22",
  "rubric": "v4",
- "site": "https://aodhangit.github.io/nams-funding-tracker/",
- "repo": "https://github.com/aodhangit/nams-funding-tracker",
+ "site": "https://aodhangit.github.io/biomedical-methods-atlas/",
+ "repo": "https://github.com/aodhangit/biomedical-methods-atlas",
  "years": [
   2018,
   2019,
@@ -312,6 +312,10 @@
   "max": 42.075028,
   "max_year": 2018
  },
+ "check_disease": {
+  "n": 100,
+  "match": 87
+ },
  "check_live_animals": {
   "n": 100,
   "blind": 93,
@@ -379,5 +383,11 @@
   "second_reading_total": 200,
   "other_marked": 6,
   "not_lab_found_any": 0
+ },
+ "check_ai": {
+  "marked": 30,
+  "confirmed": 24,
+  "others": 30,
+  "missed": 0
  }
 }
