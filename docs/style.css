@@ -1,11 +1,11 @@
 /* Reference-work look: navy top bar, thin gray rules, serif headings, sans-serif text. Light and dark themes;
    the theme follows the computer's setting until the reader picks one with the switch in the top bar. */
 :root{color-scheme:only light;--bg:#fff;--bar:#13294b;--bar2:#0d1f3a;--ink:#1a1d21;--t2:#3f4853;--t3:#5a636e;--line:#d6dae0;--line2:#8c95a1;
-  --soft:#f6f7f9;--grid:#e8eaed;--link:#1d5196;--an:#b3472a;--lab:#2869b8;--no:#5f7a6a;--tag:#eef1f4;--focus:#f2b705;
+  --soft:#f6f7f9;--grid:#e8eaed;--link:#1d5196;--an:#b3472a;--lab:#2869b8;--ai:#7a4aa8;--no:#5f7a6a;--tag:#eef1f4;--focus:#f2b705;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 :root[data-theme=dark]{color-scheme:dark;--bg:#121619;--bar:#0b1830;--bar2:#060f20;--ink:#e6e9ed;--t2:#c0c7d0;--t3:#9aa4b0;--line:#2e353e;
-  --line2:#66717e;--soft:#1a1f25;--grid:#262c33;--link:#8fb8f5;--an:#e58566;--lab:#73a7ee;--no:#8fb59e;--tag:#222930}
+  --line2:#66717e;--soft:#1a1f25;--grid:#262c33;--link:#8fb8f5;--an:#e58566;--lab:#73a7ee;--ai:#c09be8;--no:#8fb59e;--tag:#222930}
 *{box-sizing:border-box}
 html{scroll-padding-top:16px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
@@ -80,8 +80,8 @@ ul.find li:first-child{border-top:1px solid var(--line)}
 figure{margin:16px 0 20px;padding:0}
 figcaption{font-size:14px;color:var(--t2);margin-bottom:6px}figcaption b{color:var(--ink)}
 svg.chart{display:block;width:100%;height:280px;font:12px var(--sans);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.grid{stroke:var(--grid)}.ax{fill:var(--t3)}.l-an{fill:none;stroke:var(--an);stroke-width:2.25}.l-lab{fill:none;stroke:var(--lab);stroke-width:2.25}
-.b-an{fill:var(--an);opacity:.16}.b-lab{fill:var(--lab);opacity:.16}.lbl{font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.grid{stroke:var(--grid)}.ax{fill:var(--t3)}.l-an{fill:none;stroke:var(--an);stroke-width:2.25}.l-lab{fill:none;stroke:var(--lab);stroke-width:2.25}.l-ai{fill:none;stroke:var(--ai);stroke-width:2.25}
+.b-an{fill:var(--an);opacity:.16}.b-lab{fill:var(--lab);opacity:.16}.b-ai{fill:var(--ai);opacity:.16}.lbl{font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--t2);margin:4px 0}.key i{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:6px}
 table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;width:100%}
 th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child{text-align:left}
@@ -196,3 +196,20 @@ header.site .theme{margin-left:auto;display:inline-flex;align-items:center;justi
 header.site .theme:hover{color:#fff;background:none}
 header.site .theme:focus-visible{outline:2px solid #fff;outline-offset:1px}
 header.site .theme svg{display:block}
+
+/* homepage findings: three equal boxes */
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line);margin:0 0 22px}
+.findings>section{padding:12px 16px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.findings>section:first-child{border-left:0;padding-left:0}
+.findings .kick{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--t3);margin:0 0 4px}
+.findings h3{font-size:19px;margin:0 0 8px}
+.findings .nums{display:flex;gap:22px;margin:0 0 8px}
+.findings .num{display:flex;flex-direction:column;line-height:1.15}
+.findings .num b{font-family:var(--serif);font-size:28px;font-weight:600;color:var(--ink)}
+.findings .num span{font-size:13px;color:var(--t3)}
+.findings p{margin:0 0 6px}
+.findings .see{margin-top:auto;padding-top:4px;font-size:14px}
+.lede{font-size:18px;margin:0 0 16px}
+.home h1{font-size:28px;text-wrap:balance}
+@media(max-width:1000px){.findings{grid-template-columns:1fr}.findings>section{border-left:0;border-top:1px solid var(--line);padding:14px 0}.findings>section:first-child{border-top:0;padding-top:4px}}
+@media(max-width:520px){.home h1{font-size:24px}}

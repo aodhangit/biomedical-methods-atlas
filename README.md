@@ -4,10 +4,10 @@
 
 **[Website](https://biomethodsatlas.org/) · [Search the grants](https://biomethodsatlas.org/explorer.html) · [Brief: method, checks and limits](https://biomethodsatlas.org/brief.html)**
 
-Is NIH moving away from animal research? Not in its new grants so far. In fiscal year 2018, 42.1% of new NIH grants
-to outside researchers planned to use live animals. In 2026, it was 41.2%.
+Search 127,829 medical research grants by method. See which new NIH grants plan to use live animals, lab-grown
+models or AI, and how that has changed since 2018.
 
-The site has three pages: a summary, a grant explorer and a brief (*Animal use in new NIH grants, 2018-2026*) with
+The site has three pages: a summary with a search box, a grant explorer and a brief (*Animal use in new NIH grants, 2018-2026*) with
 the method, checks and limits. This is a finished snapshot. It won't be updated.
 
 ## What we found
@@ -21,6 +21,9 @@ Every number below comes from `results/summary.json`, written by `analyze.py`. D
   2026, up 3.2 points (+2.7 to +3.8). 9 of the 40 grants with this label that were re-checked didn't hold up, at a
   similar rate in early and recent years, so the true shares are probably lower and the exact size of the rise is
   uncertain.
+- **AI** (AI or machine learning used in the planned work): 3.6% in 2018, 11.0% in 2026, up 7.5 points (+6.9 to +8.1). The
+  software marks AI somewhat too often, so the true shares are probably a little lower; the rise holds up in the
+  checks below.
 
 ## Which grants
 All 127,829 new grants that NIH awarded to outside researchers in fiscal years 2018 to 2026, as listed in
@@ -46,15 +49,20 @@ or bioprinted tissue.
   author re-reviewed the disagreements with the software's label in view (that second figure is probably too generous).
   Before review, the software marked live animals on 5 grants where the reviewers found none and missed 2. 22 of the 100 grants
   are not in the group above (for example, projects in NIH's own labs).
-- **Lab-grown models:** no full hand check. A second AI reading looked at 200 grants. 40 were drawn from
-  grants the software marked (20 from 2018 to 2020, 20 from 2024 to 2026); the author judged by hand the 11 of those 40 where
+- **Lab-grown models:** no full hand check. A second reading, done by AI software rather than a person, looked at 200 grants. 40 were drawn from
+  grants the software marked (20 from 2018 to 2020, 20 from 2024 to 2026); the author judged by hand only the 11 of those 40 where
   the two readings disagreed. 154 were grants the software didn't mark. The other 6 were drawn for a separate check and
   were also marked as lab-grown models; we left them out because they were drawn a different way. The label held up for
   15 of 20 early (95% interval 53% to 89%) and 16 of 20 recent (58% to 92%). Among the 154 grants the software didn't
   mark, the second reading found none that should have been; no person checked those.
-- **AI use in the research** (an explorer filter only; no trend is reported): in a blind hand check, 24 of 30 grants
-  labeled AI were confirmed, and none were missed among 30 others, so the true share is probably somewhat lower
-  (`data/hand_ai_owner.csv`).
+- **AI use in the research:** in a blind hand check, 24 of 30 grants labeled AI were confirmed, and none were missed
+  among 30 others, so the true share is probably somewhat lower (`data/hand_ai_owner.csv`, checked by the author).
+  The same software second reading also looked at the AI label: 30 grants marked AI from 2018 to 2020 and 30 from 2024 to
+  2026, plus 50 unmarked grants without AI words in each period. The author judged by hand only the 8 where the two readings
+  disagreed. The label held up for 26 of 30 early (70.3% to 94.7%) and 28 of 30 recent (78.7% to 98.2%), and none of the
+  unmarked grants should have been marked. Allowing for these errors, the share rose from about 3.9% (2018 to 2020) to
+  9.3% (2024 to 2026), up 5.5 points (95% interval +1.1 to +9.2). This is not a full hand check, and grants marked unclear
+  count as not using AI.
 - **No hand check:** the kind of animal named. The disease area matched on 87 of 100 in the 100-grant check.
 
 ## What this can't tell you

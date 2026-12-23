@@ -7,10 +7,10 @@ const fmt = {
   abs: v => Math.abs(v).toFixed(1),
   cap: s => /^[a-z][A-Z]/.test(s) ? s : s[0].toUpperCase() + s.slice(1),
 };
-/* Line chart of the live-animal and lab-based shares by fiscal year, with 95% interval bands. */
+/* Line chart of the live-animal, lab-based and AI shares by fiscal year, with 95% interval bands. */
 function shareChart(svg, D) {
   const Y = D.years, rows = Y.map(y => D.by_year[y]);
-  const series = [["an", "live_animals", "Plan to use live animals"], ["lab", "lab_based", "Plan to use lab-grown models"]];
+  const series = [["an", "live_animals", "Plan to use live animals"], ["lab", "lab_based", "Plan to use lab-grown models"], ["ai", "ai", "Plan to use AI"]];
   const draw = () => {
     const W = svg.clientWidth, H = svg.clientHeight, L = 40, R = 16, T = 12, B = 28;
     if (!W) return;
@@ -22,7 +22,8 @@ function shareChart(svg, D) {
       const P = rows.map(r => r[k]);
       s += `<path class="b-${c}" d="M${P.map((p, i) => x(i) + "," + y(p.ci[1])).join("L")}L${P.map((p, i) => x(i) + "," + y(p.ci[0])).reverse().join("L")}Z"/>`;
       s += `<polyline class="l-${c}" points="${P.map((p, i) => x(i) + "," + y(p.pct)).join(" ")}"/>`;
-      s += `<text class="lbl" x="${x(0)}" y="${y(P[0].pct) - 10}" fill="var(--${c})">${name}</text>`;
+      const end = c === "ai", j = end ? P.length - 1 : 0;   // the AI label sits at the right end, clear of the lab-grown label
+      s += `<text class="lbl" x="${x(j)}" y="${y(P[j].pct) - 10}" text-anchor="${end ? "end" : "start"}" fill="var(--${c})">${name}</text>`;
     }
     svg.innerHTML = s;
   };
@@ -30,9 +31,9 @@ function shareChart(svg, D) {
   svg.setAttribute("aria-label", series.map(([, k, name]) => `${name}: ${Y.map(yr => `${yr} ${fmt.pct(D.by_year[yr][k].pct)}`).join(", ")}`).join(". ") + ".");
 }
 function yearTable(table, D) {
-  table.innerHTML = `<thead><tr><th scope="col">Fiscal year</th><th scope="col">Grants labeled</th><th scope="col">Plan to use live animals</th><th scope="col">95% interval</th><th scope="col">Plan to use lab-grown models</th><th scope="col">95% interval</th></tr></thead><tbody>`
-    + D.years.map(y => { const r = D.by_year[y], a = r.live_animals, b = r.lab_based;
-      return `<tr><th scope="row">${y}</th><td>${fmt.num(r.labeled)}</td><td>${fmt.pct(a.pct)} (${fmt.num(a.k)})</td><td>${fmt.pct(a.ci[0])} to ${fmt.pct(a.ci[1])}</td><td>${fmt.pct(b.pct)} (${fmt.num(b.k)})</td><td>${fmt.pct(b.ci[0])} to ${fmt.pct(b.ci[1])}</td></tr>`; }).join("") + "</tbody>";
+  table.innerHTML = `<thead><tr><th scope="col">Fiscal year</th><th scope="col">Grants labeled</th><th scope="col">Plan to use live animals</th><th scope="col">95% interval</th><th scope="col">Plan to use lab-grown models</th><th scope="col">95% interval</th><th scope="col">Plan to use AI</th><th scope="col">95% interval</th></tr></thead><tbody>`
+    + D.years.map(y => { const r = D.by_year[y], a = r.live_animals, b = r.lab_based, c = r.ai;
+      return `<tr><th scope="row">${y}</th><td>${fmt.num(r.labeled)}</td><td>${fmt.pct(a.pct)} (${fmt.num(a.k)})</td><td>${fmt.pct(a.ci[0])} to ${fmt.pct(a.ci[1])}</td><td>${fmt.pct(b.pct)} (${fmt.num(b.k)})</td><td>${fmt.pct(b.ci[0])} to ${fmt.pct(b.ci[1])}</td><td>${fmt.pct(c.pct)} (${fmt.num(c.k)})</td><td>${fmt.pct(c.ci[0])} to ${fmt.pct(c.ci[1])}</td></tr>`; }).join("") + "</tbody>";
 }
 /* Fill every element with data-v="path.to.value" (and optional data-f="pct|pts|num"). */
 function fillData(D, root = document) {

@@ -185,8 +185,9 @@ def main():
         n = len(lab_rows)
         a = sum(map(uses_animals, lab_rows))
         lb = sum(1 for x in lab_rows if lab_methods(x))
+        ai = sum(1 for x in lab_rows if x["uses_ai_ml"] == "yes")   # "unclear" counts as not AI
         years[y] = {"grants": len(grants[y]), "labeled": n, "all_new_grants_in_reporter": all_new[y],
-                    "live_animals": share(a, n), "lab_based": share(lb, n),
+                    "live_animals": share(a, n), "lab_based": share(lb, n), "ai": share(ai, n),
                     "lab_methods": {m: sum(1 for x in lab_rows if m in lab_methods(x)) for m in LAB}}
     y0, yn = YEARS[0], YEARS[-1]
 
@@ -201,7 +202,8 @@ def main():
         "by_year": years,
         "change": {"live_animals_%d_%d" % (y0, yn): ch("live_animals", y0, yn),
                    "live_animals_2024_%d" % yn: ch("live_animals", 2024, yn),
-                   "lab_based_%d_%d" % (y0, yn): ch("lab_based", y0, yn)},
+                   "lab_based_%d_%d" % (y0, yn): ch("lab_based", y0, yn),
+                   "ai_%d_%d" % (y0, yn): ch("ai", y0, yn)},
         "live_animals_range": {"min": min(an_pct.values()), "min_year": min(an_pct, key=an_pct.get),
                                "max": max(an_pct.values()), "max_year": max(an_pct, key=an_pct.get)},
     }
@@ -241,6 +243,15 @@ def main():
     rest = [h for h in ha if L[h["appl_id"]]["uses_ai_ml"] != "yes"]
     summary["check_ai"] = {"marked": len(yes), "confirmed": sum(h["uses_ai"] == "yes" for h in yes),
                            "others": len(rest), "missed": sum(h["uses_ai"] == "yes" for h in rest)}
+
+    # AI label in the second reading (same 200 grants as the lab-based re-check): 30 marked AI and 50 not, per period
+    summary["check_ai_periods"] = {p: {"confirmed": j["periods"][p]["ai"]["model_yes_right"],
+                                       "not_ai_found": j["periods"][p]["ai"]["model_no_right"]} for p in ("early", "recent")}
+    summary["check_ai_periods"]["judged_by_hand"] = sum(1 for r in dis if r["question"] == "uses AI")
+    ca = j["change_recent_minus_early"]["ai"]["corrected_points"]
+    summary["check_ai_periods"]["corrected_change"] = {"points": ca[0], "ci": ca[1]}
+    summary["check_ai_periods"]["corrected_share"] = {p: {"pct": j["periods"][p]["ai"]["corrected_share"][0],
+                                                          "ci": j["periods"][p]["ai"]["corrected_share"][1]} for p in ("early", "recent")}
 
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     json.dump(summary, open(os.path.join(HERE, "results", "summary.json"), "w"), indent=1)
@@ -296,7 +307,7 @@ def main():
     for name in ("index", "brief", "explorer"):
         t = open(os.path.join(DOCS, name + "_template.html")).read()
         t = t.replace("__DATA__", data).replace("{{SITE}}", SITE).replace("{{REPO}}", REPO) \
-             .replace("{{COLLECTED}}", collected_text)
+             .replace("{{COLLECTED}}", collected_text).replace("{{N_GRANTS}}", "{:,}".format(summary["total_grants"]))
         left = re.findall(r"\{\{[A-Z_]+\}\}", t)
         if left:
             sys.exit("unknown placeholder in %s: %s" % (name, left))

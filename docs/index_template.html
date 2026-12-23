@@ -5,16 +5,16 @@
 <meta name="color-scheme" content="light dark">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biomedical Methods Atlas: How new US-funded medical research gets done, 2018–2026</title>
-<meta name="description" content="How many new NIH grants to outside researchers plan to use live animals, fiscal years 2018 to 2026. A finished snapshot.">
+<title>Search {{N_GRANTS}} medical research grants by method | Biomedical Methods Atlas</title>
+<meta name="description" content="See which new NIH grants plan to use live animals, lab-grown models or AI, fiscal years 2018 to 2026, and how that has changed. A finished snapshot.">
 <link rel="canonical" href="{{SITE}}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Biomedical Methods Atlas">
-<meta property="og:title" content="Biomedical Methods Atlas: Is NIH moving away from animal research?">
-<meta property="og:description" content="How many new NIH grants to outside researchers plan to use live animals, fiscal years 2018 to 2026.">
+<meta property="og:title" content="Search {{N_GRANTS}} medical research grants by method | Biomedical Methods Atlas">
+<meta property="og:description" content="See which new NIH grants plan to use live animals, lab-grown models or AI, fiscal years 2018 to 2026, and how that has changed.">
 <meta property="og:url" content="{{SITE}}">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,37 +25,49 @@
 <main id="main" class="in page">
 <div class="cols home">
 <div class="top">
-<h1>Is NIH moving away from animal research?</h1>
-<p class="answer">Not in its new grants so far. In fiscal year 2018, <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> planned to use live animals. In 2026, it was <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span>.</p>
+<h1>Search <span data-v="total_grants" data-f="num"></span> medical research grants by method</h1>
+<p class="lede">See which new NIH grants plan to use live animals, lab-grown models or AI, and how that has changed since 2018.</p>
 <form class="search" action="explorer.html" method="get" id="sf">
 <label for="q">Search by disease, method or university</label>
 <div class="row"><input type="search" id="q" name="q" autocomplete="off"><button class="btn" type="submit">Search grants</button></div>
 </form>
 <p class="try" id="try">Try: <a href="explorer.html#q=Alzheimer%27s">Alzheimer's</a> · <a href="explorer.html#q=Stanford">Stanford</a> · <a href="explorer.html#q=breast%20cancer">breast cancer</a> · <a href="explorer.html#q=organoids">organoids</a> · <a href="explorer.html#q=zebrafish">zebrafish</a></p>
-<p class="note" style="margin:0 0 4px">Most grant searches look for words. This one shows how the research is planned: with live animals, lab-grown models or AI.</p>
+
+<h2>What the grants show</h2>
+<div class="findings">
+<section aria-labelledby="f-an"><p class="kick" id="f-an">Live animals</p>
+<h3>Little change</h3>
+<p class="nums"><span class="num"><b data-v="by_year.2018.live_animals.pct" data-f="pct"></b><span>in 2018</span></span><span class="num"><b data-v="by_year.2026.live_animals.pct" data-f="pct"></b><span>in 2026</span></span></p>
+<p>Share of new grants planning to use live animals.</p>
+<a class="see" href="explorer.html#y=2026&amp;an=yes">See the grants</a></section>
+<section aria-labelledby="f-lab"><p class="kick" id="f-lab">Lab-grown models</p>
+<h3>Rising</h3>
+<p class="nums"><span class="num"><b data-v="by_year.2018.lab_based.pct" data-f="pct"></b><span>in 2018</span></span><span class="num"><b data-v="by_year.2026.lab_based.pct" data-f="pct"></b><span>in 2026</span></span></p>
+<p>Share planning to use models such as organoids or organ chips.</p>
+<p class="note">These shares are probably too high. <a href="brief.html#accuracy-lab">See the brief</a>.</p>
+<a class="see" href="explorer.html#y=2026&amp;lab=any">See the grants</a></section>
+<section aria-labelledby="f-ai"><p class="kick" id="f-ai">AI</p>
+<h3>Rising</h3>
+<p class="nums"><span class="num"><b data-v="by_year.2018.ai.pct" data-f="pct"></b><span>in 2018</span></span><span class="num"><b data-v="by_year.2026.ai.pct" data-f="pct"></b><span>in 2026</span></span></p>
+<p>Share planning to use AI or machine learning in the research.</p>
+<p class="note">These shares may be a little too high. <a href="brief.html#accuracy-ai">See the brief</a>.</p>
+<a class="see" href="explorer.html#y=2026&amp;ai=yes">See the grants</a></section>
+</div>
+
 <figure>
-<figcaption><b>Share of new grants, by fiscal year.</b> Shaded bands show the range the true share probably falls in (95% interval).</figcaption>
-<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span></div>
+<figcaption><b>Share of new grants, by fiscal year.</b> Shaded bands show the range the true share probably falls in (95% interval). A grant can plan more than one method.</figcaption>
+<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span><span><i style="background:var(--ai)"></i>Plan to use AI</span></div>
 <svg class="chart" id="chart" role="img"></svg>
 </figure>
 <div class="under"><details class="tbl"><summary>Show the numbers as a table</summary><div class="scroll"><table id="tb"></table></div></details><a class="method" href="brief.html#method">How the labels were made and checked</a></div>
 </div>
 <div class="rest">
 
-<h2>What changed, and what didn't</h2>
-<ul class="find">
-<li>In 2026, <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span> of new grants planned to use live animals, compared with <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> in 2018. That is no clear change: <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#y=2026&amp;an=yes">See the grants</a></li>
-<li>The share stayed between <span data-v="live_animals_range.min" data-f="pct"></span> (<span data-v="live_animals_range.min_year"></span>) and <span data-v="live_animals_range.max" data-f="pct"></span> (<span data-v="live_animals_range.max_year"></span>) in every year. <a id="minlink" href="explorer.html">See the grants</a></li>
-<li>Grants planning to use lab-grown models (organoids, organ chips, cells grown from reprogrammed stem cells, or engineered tissue) rose from <span data-v="by_year.2018.lab_based.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.lab_based.pct" data-f="pct"></span> in 2026, up <span data-v="change.lab_based_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.lab_based_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.lab_based_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#y=2026&amp;lab=any">See the grants</a>
-<br><span class="note">These shares are probably too high. <a href="brief.html#accuracy-lab">See the brief</a>.</span></li>
-</ul>
-<p class="note" style="margin-top:8px">Differences are calculated before rounding.</p>
-
 <h2>Why it matters</h2>
-<p>In 2025, NIH said it would put more weight on research methods based on human biology, such as lab-grown tissue and computer models. This site checks whether new grants show that change.</p>
+<p>In 2025, NIH said it would put more weight on research methods based on human biology, such as lab-grown tissue and computer models. Over the same years, more grants have planned to use AI. This site shows how often new grants plan each of these methods, and how that has changed.</p>
 
 <h2>What this can't tell you</h2>
-<p>Summaries don't always mention every method. The labels can be wrong, and a change over time doesn't show what caused it. "Live animals" here means vertebrates other than people, such as mice, fish and monkeys.</p>
+<p>Summaries don't always mention every method. The labels can be wrong, and a change over time doesn't show what caused it. "Live animals" here means vertebrates other than people, such as mice, fish and monkeys. "AI" means the planned work uses AI or machine learning, not ordinary statistics.</p>
 </div>
 
 <aside class="facts" aria-labelledby="qf">
@@ -74,11 +86,10 @@
 <p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 <script>
 fillData(D);
 document.querySelectorAll(".span").forEach(e => e.textContent = `${D.years[0]} to ${D.years[D.years.length - 1]}`);
-document.getElementById("minlink").href = `explorer.html#y=${D.live_animals_range.min_year}&an=yes`;
 shareChart(document.getElementById("chart"), D);
 yearTable(document.getElementById("tb"), D);
 document.getElementById("sf").addEventListener("submit", e => {

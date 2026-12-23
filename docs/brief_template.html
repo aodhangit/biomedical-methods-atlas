@@ -14,7 +14,7 @@
 <meta property="og:description" content="Method, results and limits: how many new NIH grants to outside researchers planned to use live animals, fiscal years 2018 to 2026.">
 <meta property="og:url" content="{{SITE}}brief.html">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
 
 <div class="cols left">
 <div><nav class="toc" aria-label="Contents"><p>Contents</p><ol>
-<li><a href="#found">Live animals stayed level; lab-grown models rose</a></li>
+<li><a href="#found">Live animals stayed level; lab-grown models and AI rose</a></li>
 <li><a href="#group">Which grants we counted</a></li>
 <li><a href="#method">How the labels were made</a></li>
 <li><a href="#accuracy">How accurate the labels are</a></li>
@@ -37,13 +37,14 @@
 </ol></nav></div>
 <article>
 <section id="found">
-<h2>Live animals stayed level; lab-grown models rose</h2>
+<h2>Live animals stayed level; lab-grown models and AI rose</h2>
 <p>The share of new grants that planned to use live animals stayed between <span data-v="live_animals_range.min" data-f="pct"></span> and <span data-v="live_animals_range.max" data-f="pct"></span> in every year from 2018 to 2026. Differences are calculated before rounding. The change from 2018 to 2026 was <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>). A 95% interval is the range the true value probably falls in.</p>
 <p>From <span data-v="live_animals_range.min_year"></span>, the lowest year, to 2026 the share rose <span data-v="change.live_animals_2024_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.live_animals_2024_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2024_2026.ci.1" data-f="pts"></span>). Our checks can't confirm a change this small, so we don't treat it as a trend.</p>
 <p>Grants that planned to use lab-grown models rose from <span data-v="by_year.2018.lab_based.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.lab_based.pct" data-f="pct"></span> in 2026, up <span data-v="change.lab_based_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.lab_based_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.lab_based_2018_2026.ci.1" data-f="pts"></span>). This label is less accurate than the live-animal label (see below), so read the exact shares with care.</p>
+<p>Grants that planned to use AI or machine learning in the research rose from <span data-v="by_year.2018.ai.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.ai.pct" data-f="pct"></span> in 2026, up <span data-v="change.ai_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.ai_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.ai_2018_2026.ci.1" data-f="pts"></span>). The software marks AI somewhat too often, so the true shares are probably a little lower (see below).</p>
 <figure>
-<figcaption><b>Figure 1.</b> Share of new grants that plan to use live animals or lab-grown models, by fiscal year. Shaded bands show the 95% intervals.</figcaption>
-<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span></div>
+<figcaption><b>Figure 1.</b> Share of new grants that plan to use live animals, lab-grown models or AI, by fiscal year. Shaded bands show the 95% intervals. A grant can plan more than one method.</figcaption>
+<div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span><span><i style="background:var(--ai)"></i>Plan to use AI</span></div>
 <svg class="chart" id="chart" role="img"></svg>
 </figure>
 <figure><figcaption><b>Table 1.</b> The numbers behind Figure 1. Shares are out of grants with a label.</figcaption><div class="scroll"><table id="tb"></table></div></figure>
@@ -58,7 +59,7 @@
 
 <section id="method">
 <h2>How the labels were made</h2>
-<p>AI helped label the grants, and a sample was checked by hand. An AI language model (Claude Haiku 5.5, from Anthropic) read each grant's title and public summary and followed <a href="{{REPO}}/blob/main/RUBRIC.md">written labeling rules</a>. The labels describe the planned work, not methods a summary mentions only as background. A second AI reading was used to re-check the lab-grown model label (see <a href="#accuracy">How accurate the labels are</a>).</p>
+<p>AI helped label the grants, and a sample was checked by hand. An AI language model (Claude Haiku 5.5, from Anthropic) read each grant's title and public summary and followed <a href="{{REPO}}/blob/main/RUBRIC.md">written labeling rules</a>. The labels describe the planned work, not methods a summary mentions only as background. A second reading, done by AI software rather than a person, was used to re-check the lab-grown model and AI labels; the author judged by hand only the grants where the two readings disagreed (see <a href="#accuracy">How accurate the labels are</a>).</p>
 <p>A grant counts as planning to use live animals if its planned work includes experiments on living vertebrates other than people, such as mice, rats, fish, pigs or monkeys. Insects and worms don't count.</p>
 <p>A grant counts as planning to use lab-grown models if its planned work names organoids, organ chips, cells made from induced pluripotent stem cells (iPSCs), or engineered or bioprinted tissue. These can be made from human or animal cells.</p>
 </section>
@@ -70,13 +71,17 @@
 <p>Before review, the software's live-animal label matched theirs on <span data-v="check_live_animals.blind"></span> of 100 grants. The author then re-reviewed the disagreements with the software's label in view. After that, they matched on <span data-v="check_live_animals.after"></span> of 100. The second figure is probably too generous, because the software's answer was visible.</p>
 <p>In the blind labels, the software marked live animals on <span data-v="check_live_animals.model_yes_hand_no"></span> grants where the reviewers found none, and missed <span data-v="check_live_animals.model_no_hand_yes"></span>. So the software may count live-animal use a little too often. The 100 grants were drawn from all new NIH grants, so <span data-v="check_live_animals.outside_group"></span> of them are not in the group this site reports on (for example, projects in NIH's own labs).</p>
 <h3 id="accuracy-lab">Lab-grown models</h3>
-<p>This label has no full hand check. A second AI reading looked at <span data-v="check_lab_based.second_reading_total"></span> grants. <span data-v="check_lab_based.drawn_lab"></span> of them were grants the software marked as planning lab-grown models, half from 2018 to 2020 and half from 2024 to 2026. Where the two readings disagreed, the author judged by hand: <span data-v="check_lab_based.judged_by_hand"></span> grants. <span data-v="check_lab_based.not_lab_checked"></span> were grants the software didn't mark. The other <span data-v="check_lab_based.other_marked"></span> were drawn for a separate check and were also marked as lab-grown models; we left them out because they were drawn a different way.</p>
+<p>This label has no full hand check. A second reading, done by AI software rather than a person, looked at <span data-v="check_lab_based.second_reading_total"></span> grants. <span data-v="check_lab_based.drawn_lab"></span> of them were grants the software marked as planning lab-grown models, half from 2018 to 2020 and half from 2024 to 2026. The author judged by hand only the grants where the two readings disagreed: <span data-v="check_lab_based.judged_by_hand"></span> grants. <span data-v="check_lab_based.not_lab_checked"></span> were grants the software didn't mark. The other <span data-v="check_lab_based.other_marked"></span> were drawn for a separate check and were also marked as lab-grown models; we left them out because they were drawn a different way.</p>
 <p>In the end, the label held up for <span data-v="check_lab_based.early.confirmed.k"></span> of <span data-v="check_lab_based.early.confirmed.n"></span> grants from 2018 to 2020 (95% interval <span data-v="check_lab_based.early.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.early.confirmed.ci.1" data-f="pct"></span>) and <span data-v="check_lab_based.recent.confirmed.k"></span> of <span data-v="check_lab_based.recent.confirmed.n"></span> from 2024 to 2026 (<span data-v="check_lab_based.recent.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.recent.confirmed.ci.1" data-f="pct"></span>). Among the <span data-v="check_lab_based.not_lab_checked"></span> grants the software didn't mark, the second reading found <span id="nolab"></span> that should have been marked; no person checked those.</p>
 <p>So <span id="nheld"></span> of the <span data-v="check_lab_based.drawn_lab"></span> labels didn't hold up, at a similar rate in both periods. The true shares are probably lower than shown. Because the error rate was similar in both periods, label errors alone are unlikely to explain the rise, but its exact size is uncertain.</p>
-<h3>AI use in the research</h3>
-<p>The explorer can filter grants by whether the planned work uses AI or machine learning. In a blind hand check, <span data-v="check_ai.confirmed"></span> of <span data-v="check_ai.marked"></span> grants labeled AI were confirmed, and none were missed among <span data-v="check_ai.others"></span> others, so the true share is probably somewhat lower. We make no claim about how AI use changed over time.</p>
+<h3 id="accuracy-ai">AI use in the research</h3>
+<p>The author checked 60 grants by hand without seeing the software's labels: <span data-v="check_ai.marked"></span> the software marked as using AI and <span data-v="check_ai.others"></span> it didn't, including 20 whose summaries mention AI words.</p>
+<p>In a blind hand check, <span data-v="check_ai.confirmed"></span> of <span data-v="check_ai.marked"></span> grants labeled AI were confirmed, and none were missed among <span data-v="check_ai.others"></span> others, so the true share is probably somewhat lower.</p>
+<p>To see whether the rise holds up, the same software second reading described above also looked at the AI label: <span data-v="check_ai_periods.early.confirmed.n"></span> grants the software marked as using AI from 2018 to 2020 and <span data-v="check_ai_periods.recent.confirmed.n"></span> from 2024 to 2026, plus <span data-v="check_ai_periods.early.not_ai_found.n"></span> grants in each period that it didn't mark and whose summaries have no AI words. The author judged by hand only the grants where the two readings disagreed: <span data-v="check_ai_periods.judged_by_hand"></span> grants. The label held up for <span data-v="check_ai_periods.early.confirmed.k"></span> of <span data-v="check_ai_periods.early.confirmed.n"></span> grants from 2018 to 2020 (95% interval <span data-v="check_ai_periods.early.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_ai_periods.early.confirmed.ci.1" data-f="pct"></span>) and <span data-v="check_ai_periods.recent.confirmed.k"></span> of <span data-v="check_ai_periods.recent.confirmed.n"></span> from 2024 to 2026 (<span data-v="check_ai_periods.recent.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_ai_periods.recent.confirmed.ci.1" data-f="pct"></span>). Among the grants the software didn't mark, the second reading found none that should have been marked; no person checked those.</p>
+<p>Allowing for these errors, about <span data-v="check_ai_periods.corrected_share.early.pct" data-f="pct"></span> of new grants planned to use AI in 2018 to 2020 and <span data-v="check_ai_periods.corrected_share.recent.pct" data-f="pct"></span> in 2024 to 2026: a rise of <span data-v="check_ai_periods.corrected_change.points" data-f="abs"></span> points (95% interval <span data-v="check_ai_periods.corrected_change.ci.0" data-f="pts"></span> to <span data-v="check_ai_periods.corrected_change.ci.1" data-f="pts"></span>). So the rise holds up, but the exact shares and the size of the rise are uncertain.</p>
+<p>Limits of this check: it is not a full hand check, because no person looked at grants where both readings agreed. Grants the software marked as unclear count as not using AI, and they weren't part of the second reading.</p>
 <h3>What had no hand check</h3>
-<p>The kind of animal named (mouse, rat, zebrafish, monkey or other primate, other vertebrate) had no hand check. Lab-grown models had only the partial re-check above. The disease area was compared in the same 100-grant check as the live-animal label: it matched on <span data-v="check_disease.match"></span> of <span data-v="check_disease.n"></span>. Institute, organization, state and first-year funding come from NIH's records, not from our labels.</p>
+<p>The kind of animal named (mouse, rat, zebrafish, monkey or other primate, other vertebrate) had no hand check. Lab-grown models and the change in AI use had only the partial re-checks above. The disease area was compared in the same 100-grant check as the live-animal label: it matched on <span data-v="check_disease.match"></span> of <span data-v="check_disease.n"></span>. Institute, organization, state and first-year funding come from NIH's records, not from our labels.</p>
 </section>
 
 <section id="limits">
@@ -86,7 +91,8 @@
 <li>Some summaries don't name an animal. In those cases, the label may be inferred from the type of research described.</li>
 <li>Some grants labeled as using live animals name only invertebrates such as fruit flies or worms, which our rules don't count: 164 clear cases, and up to 955 if unclear ones are included. Leaving them out changes each year's share by less than 1 point.</li>
 <li>A change over time doesn't show what caused it. NIH announced changes to how it weighs animal and human-based research in 2025. This snapshot doesn't test whether those changes had any effect.</li>
-<li>Grants that start late in the fiscal year (July to September) plan to use live animals less often, in every year. Comparing parts of a year can mislead.</li>
+<li>Grants that start late in the fiscal year (July to September) plan to use live animals less often in every year, and AI more often in 2023 to 2026, the years we compared. Comparing parts of a year can mislead.</li>
+<li>"AI" means the planned work develops or applies AI or machine learning. Ordinary statistics and AI mentioned only as background don't count.</li>
 <li>"Lab-grown models" follows our written rules: cells made from iPSCs count, cells from embryonic or adult stem cells don't. When judging the disagreements, the author also counted cells from embryonic stem cells.</li>
 <li>We don't report grants that use animals alone versus animals with other methods, because that label is less reliable.</li>
 <li>The data are as listed in NIH RePORTER on {{COLLECTED}}. NIH can add or correct grants later.</li>
@@ -108,7 +114,7 @@
 <p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 <script>
 fillData(D);
 document.getElementById("unl").textContent = fmt.num(D.total_grants - D.total_labeled);

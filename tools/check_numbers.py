@@ -110,7 +110,15 @@ want = [f1(S["by_year"]["2018"]["live_animals"]["pct"]) + "%", f1(S["by_year"]["
         "the %d of those %d" % (L["judged_by_hand"], L["drawn_lab"]), "%d were grants the software" % L["not_lab_checked"],
         "%d grants have" % (S["total_grants"] - S["total_labeled"]), "%d of the %d grants with this label" % (nheld, L["drawn_lab"]),
         "looked at %d grants" % L["second_reading_total"], "The other %d were" % L["other_marked"],
-        "Differences are calculated before rounding."]
+        "Differences are calculated before rounding.",
+        f1(S["by_year"]["2018"]["ai"]["pct"]) + "% in 2018", f1(S["by_year"]["2026"]["ai"]["pct"]) + "% in 2026",
+        "up %s points (+%s to +%s)" % (f1(c["ai_2018_2026"]["points"]), f1(c["ai_2018_2026"]["ci"][0]), f1(c["ai_2018_2026"]["ci"][1])),
+        "%d of 30 early" % S["check_ai_periods"]["early"]["confirmed"]["k"], "%d of 30 recent" % S["check_ai_periods"]["recent"]["confirmed"]["k"],
+        "the %d where" % S["check_ai_periods"]["judged_by_hand"],
+        "about %s%%" % f1(S["check_ai_periods"]["corrected_share"]["early"]["pct"]),
+        "up %s points (95%% interval +%s to +%s)" % (f1(S["check_ai_periods"]["corrected_change"]["points"]),
+            f1(S["check_ai_periods"]["corrected_change"]["ci"][0]), f1(S["check_ai_periods"]["corrected_change"]["ci"][1])),
+        "%d of 30 grants labeled AI" % S["check_ai"]["confirmed"]]
 missing = [w for w in want if w not in R]
 check(not missing, "README numbers equal the summary (%d checked) %s" % (len(want), missing))
 
