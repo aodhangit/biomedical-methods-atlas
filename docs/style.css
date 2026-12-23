@@ -28,10 +28,9 @@ nav.main a:hover{color:#fff;background:rgba(255,255,255,.1)}
 nav.main a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #fff;border-radius:0}
 form.bar{display:flex;flex:0 1 280px;min-height:34px;align-items:stretch}
 form.bar input{flex:1;min-width:0;font:inherit;font-size:14px;padding:6px 10px;border:1px solid #fff;border-radius:3px 0 0 3px;min-height:34px;background:#fff;color:#1a1d21}
-form.bar button,.theme{font:inherit;font-size:14px;background:var(--bar2);color:#fff;border:1px solid #6d82a3;padding:0 12px;cursor:pointer;min-height:34px}
+form.bar button{font:inherit;font-size:14px;background:var(--bar2);color:#fff;border:1px solid #6d82a3;padding:0 12px;cursor:pointer;min-height:34px}
 form.bar button{border-left:0;border-radius:0 3px 3px 0}
-.theme{border-radius:3px;display:inline-flex;align-items:center;gap:6px}
-form.bar button:hover,.theme:hover{background:#000}
+form.bar button:hover{background:#000}
 .indep{background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--t2)}
 .indep .in{padding-top:6px;padding-bottom:6px}
 
@@ -182,3 +181,18 @@ footer.site .in{padding-top:14px;padding-bottom:24px}footer.site p{margin:3px 0;
 .brandbox{display:flex;flex-direction:column;line-height:1.2}
 .tagline{font-size:13px;color:#c9d4e3;margin-top:2px}
 header.site .theme{margin-left:auto}
+
+/* example searches and the method link under the homepage chart */
+.try{font-size:14px;color:var(--t3);margin:0 0 10px;line-height:1.7}
+.try a{white-space:nowrap}
+.xsearch+.try{margin:-10px 0 16px}
+.under{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 18px}
+.under details.tbl{flex:1 1 auto}
+.under .method{font-size:14px;color:var(--t3);text-decoration:underline}
+
+/* theme switch: one small line icon */
+header.site .theme{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;min-height:40px;padding:0;
+  background:none;border:0;border-radius:3px;color:#dbe3ee;cursor:pointer;flex:0 0 auto}
+header.site .theme:hover{color:#fff;background:none}
+header.site .theme:focus-visible{outline:2px solid #fff;outline-offset:1px}
+header.site .theme svg{display:block}

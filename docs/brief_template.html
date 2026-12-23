@@ -14,13 +14,13 @@
 <meta property="og:description" content="Method, results and limits: how many new NIH grants to outside researchers planned to use live animals, fiscal years 2018 to 2026.">
 <meta property="og:url" content="{{SITE}}brief.html">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="in"><a class="brand" href="index.html">Biomedical Methods Atlas</a>
 <nav class="main" aria-label="Site"><a href="index.html">Home</a><a href="explorer.html">Explorer</a><a href="brief.html" aria-current="page">Brief</a></nav>
-<form class="bar" action="explorer.html" method="get" role="search" onsubmit="event.preventDefault();location.href='explorer.html#q='+encodeURIComponent(this.q.value.trim())"><input type="search" name="q" aria-label="Search grants" placeholder="Search grants"><button type="submit">Search</button></form><button class="theme" type="button" title="Switch between light and dark">Dark theme</button></div></header>
+<form class="bar" action="explorer.html" method="get" role="search" onsubmit="event.preventDefault();location.href='explorer.html#q='+encodeURIComponent(this.q.value.trim())"><input type="search" name="q" aria-label="Search grants" placeholder="Search grants"><button type="submit">Search</button></form><button class="theme" type="button" aria-label="Switch theme" title="Switch theme"></button></div></header>
 <div class="indep"><div class="in">Independent project, not affiliated with NIH or FDA.</div></div>
 <main id="main" class="in page">
 <h1>Animal use in new NIH grants, 2018-2026</h1>
@@ -69,7 +69,7 @@
 <p>Two people, one of them the author, labeled 100 randomly chosen grants together, agreeing on each label, without seeing the software's labels. Their labels are one set, not two independent checks.</p>
 <p>Before review, the software's live-animal label matched theirs on <span data-v="check_live_animals.blind"></span> of 100 grants. The author then re-reviewed the disagreements with the software's label in view. After that, they matched on <span data-v="check_live_animals.after"></span> of 100. The second figure is probably too generous, because the software's answer was visible.</p>
 <p>In the blind labels, the software marked live animals on <span data-v="check_live_animals.model_yes_hand_no"></span> grants where the reviewers found none, and missed <span data-v="check_live_animals.model_no_hand_yes"></span>. So the software may count live-animal use a little too often. The 100 grants were drawn from all new NIH grants, so <span data-v="check_live_animals.outside_group"></span> of them are not in the group this site reports on (for example, projects in NIH's own labs).</p>
-<h3>Lab-grown models</h3>
+<h3 id="accuracy-lab">Lab-grown models</h3>
 <p>This label has no full hand check. A second AI reading looked at <span data-v="check_lab_based.second_reading_total"></span> grants. <span data-v="check_lab_based.drawn_lab"></span> of them were grants the software marked as planning lab-grown models, half from 2018 to 2020 and half from 2024 to 2026. Where the two readings disagreed, the author judged by hand: <span data-v="check_lab_based.judged_by_hand"></span> grants. <span data-v="check_lab_based.not_lab_checked"></span> were grants the software didn't mark. The other <span data-v="check_lab_based.other_marked"></span> were drawn for a separate check and were also marked as lab-grown models; we left them out because they were drawn a different way.</p>
 <p>In the end, the label held up for <span data-v="check_lab_based.early.confirmed.k"></span> of <span data-v="check_lab_based.early.confirmed.n"></span> grants from 2018 to 2020 (95% interval <span data-v="check_lab_based.early.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.early.confirmed.ci.1" data-f="pct"></span>) and <span data-v="check_lab_based.recent.confirmed.k"></span> of <span data-v="check_lab_based.recent.confirmed.n"></span> from 2024 to 2026 (<span data-v="check_lab_based.recent.confirmed.ci.0" data-f="pct"></span> to <span data-v="check_lab_based.recent.confirmed.ci.1" data-f="pct"></span>). Among the <span data-v="check_lab_based.not_lab_checked"></span> grants the software didn't mark, the second reading found <span id="nolab"></span> that should have been marked; no person checked those.</p>
 <p>So <span id="nheld"></span> of the <span data-v="check_lab_based.drawn_lab"></span> labels didn't hold up, at a similar rate in both periods. The true shares are probably lower than shown. Because the error rate was similar in both periods, label errors alone are unlikely to explain the rise, but its exact size is uncertain.</p>
@@ -97,7 +97,7 @@
 <h2>Data, code and citation</h2>
 <p>The code (MIT license), the labels and these results (CC BY 4.0) are at <a href="{{REPO}}">github.com/aodhangit/biomedical-methods-atlas</a>.</p>
 <div class="cite"><h3>Cite this page</h3>
-<p id="cite">Kawakyu-O'Connor, A. (2026). <i>Animal use in new NIH grants, 2018-2026</i>. Biomedical Methods Atlas [data and code]. {{REPO}}</p>
+<p id="cite">Kawakyu-O'Connor, A. (2026). <i>Animal use in new NIH grants, 2018-2026</i>. Biomedical Methods Atlas [data and code]. {{SITE}}brief.html. Code and data: {{REPO}}</p>
 <button class="btn2" type="button" id="copy">Copy citation</button> <span class="note" id="copied" aria-live="polite"></span></div>
 </section>
 </article>
@@ -108,7 +108,7 @@
 <p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=9"></script>
+<script src="site.js?v=10"></script>
 <script>
 fillData(D);
 document.getElementById("unl").textContent = fmt.num(D.total_grants - D.total_labeled);

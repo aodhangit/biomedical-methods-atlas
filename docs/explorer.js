@@ -370,6 +370,9 @@ function boot() {
   $("copy").addEventListener("click", () => { const b = $("copy"), done = ok => { b.textContent = ok ? "Link copied" : "Copy failed"; setTimeout(() => b.textContent = "Copy link", 1600); };
     try { navigator.clipboard.writeText(location.href).then(() => done(true), () => done(false)); } catch (e) { done(false); } });
   $("dl").addEventListener("click", download);
+  $("try").addEventListener("click", e => { const a = e.target.closest("a"); if (!a) return;
+    e.preventDefault(); clearTimeout(t); S.q = new URLSearchParams(a.getAttribute("href").slice(1)).get("q"); $("q").value = S.q;
+    if (S.sort === "best") S.sort = ""; go(); });
   addEventListener("hashchange", () => { readHash(); $("q").value = S.q; render(); });
 }
 function download() {

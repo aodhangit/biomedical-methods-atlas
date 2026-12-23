@@ -2,7 +2,7 @@
 
 **How new US-funded medical research gets done, 2018–2026**
 
-**[Website](https://aodhangit.github.io/biomedical-methods-atlas/) · [Search the grants](https://aodhangit.github.io/biomedical-methods-atlas/explorer.html) · [Brief: method, checks and limits](https://aodhangit.github.io/biomedical-methods-atlas/brief.html)**
+**[Website](https://biomethodsatlas.org/) · [Search the grants](https://biomethodsatlas.org/explorer.html) · [Brief: method, checks and limits](https://biomethodsatlas.org/brief.html)**
 
 Is NIH moving away from animal research? Not in its new grants so far. In fiscal year 2018, 42.1% of new NIH grants
 to outside researchers planned to use live animals. In 2026, it was 41.2%.
@@ -92,7 +92,7 @@ Code: MIT ([`LICENSE`](LICENSE)). Data, labels, text and figures: CC BY 4.0 ([`L
 details come from NIH RePORTER, a U.S. government source.
 
 Cite as: Kawakyu-O'Connor, A. (2026). *Animal use in new NIH grants, 2018-2026*. Biomedical Methods Atlas [data and code].
-https://github.com/aodhangit/biomedical-methods-atlas (see [`CITATION.cff`](CITATION.cff)).
+https://biomethodsatlas.org/brief.html. Code and data: https://github.com/aodhangit/biomedical-methods-atlas (see [`CITATION.cff`](CITATION.cff)).
 
 Biomedical Methods Atlas is an independent project by Aodhan Kawakyu-O'Connor. Not affiliated with NIH or FDA. Data from NIH RePORTER, collected
 22 December 2026.

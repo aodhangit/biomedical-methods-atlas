@@ -14,13 +14,13 @@
 <meta property="og:description" content="How many new NIH grants to outside researchers plan to use live animals, fiscal years 2018 to 2026.">
 <meta property="og:url" content="{{SITE}}">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="in"><div class="brandbox"><a class="brand" href="index.html">Biomedical Methods Atlas</a><span class="tagline">How new US-funded medical research gets done, 2018–2026</span></div>
 <nav class="main" aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="explorer.html">Explorer</a><a href="brief.html">Brief</a></nav>
-<button class="theme" type="button" title="Switch between light and dark">Dark theme</button></div></header>
+<button class="theme" type="button" aria-label="Switch theme" title="Switch theme"></button></div></header>
 <div class="indep"><div class="in">Covers <span data-v="total_grants" data-f="num"></span> new grants from the National Institutes of Health (NIH). Independent project, not affiliated with NIH or FDA.</div></div>
 <main id="main" class="in page">
 <div class="cols home">
@@ -31,13 +31,14 @@
 <label for="q">Search by disease, method or university</label>
 <div class="row"><input type="search" id="q" name="q" autocomplete="off"><button class="btn" type="submit">Search grants</button></div>
 </form>
+<p class="try" id="try">Try: <a href="explorer.html#q=Alzheimer%27s">Alzheimer's</a> · <a href="explorer.html#q=Stanford">Stanford</a> · <a href="explorer.html#q=breast%20cancer">breast cancer</a> · <a href="explorer.html#q=organoids">organoids</a> · <a href="explorer.html#q=zebrafish">zebrafish</a></p>
 <p class="note" style="margin:0 0 4px">Most grant searches look for words. This one shows how the research is planned: with live animals, lab-grown models or AI.</p>
 <figure>
 <figcaption><b>Share of new grants, by fiscal year.</b> Shaded bands show the range the true share probably falls in (95% interval).</figcaption>
 <div class="key"><span><i style="background:var(--an)"></i>Plan to use live animals</span><span><i style="background:var(--lab)"></i>Plan to use lab-grown models</span></div>
 <svg class="chart" id="chart" role="img"></svg>
 </figure>
-<details class="tbl"><summary>Show the numbers as a table</summary><div class="scroll"><table id="tb"></table></div></details>
+<div class="under"><details class="tbl"><summary>Show the numbers as a table</summary><div class="scroll"><table id="tb"></table></div></details><a class="method" href="brief.html#method">How the labels were made and checked</a></div>
 </div>
 <div class="rest">
 
@@ -46,7 +47,7 @@
 <li>In 2026, <span data-v="by_year.2026.live_animals.pct" data-f="pct"></span> of new grants planned to use live animals, compared with <span data-v="by_year.2018.live_animals.pct" data-f="pct"></span> in 2018. That is no clear change: <span data-v="change.live_animals_2018_2026.points" data-f="pts"></span> points (95% interval <span data-v="change.live_animals_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.live_animals_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#y=2026&amp;an=yes">See the grants</a></li>
 <li>The share stayed between <span data-v="live_animals_range.min" data-f="pct"></span> (<span data-v="live_animals_range.min_year"></span>) and <span data-v="live_animals_range.max" data-f="pct"></span> (<span data-v="live_animals_range.max_year"></span>) in every year. <a id="minlink" href="explorer.html">See the grants</a></li>
 <li>Grants planning to use lab-grown models (organoids, organ chips, cells grown from reprogrammed stem cells, or engineered tissue) rose from <span data-v="by_year.2018.lab_based.pct" data-f="pct"></span> in 2018 to <span data-v="by_year.2026.lab_based.pct" data-f="pct"></span> in 2026, up <span data-v="change.lab_based_2018_2026.points" data-f="abs"></span> points (95% interval <span data-v="change.lab_based_2018_2026.ci.0" data-f="pts"></span> to <span data-v="change.lab_based_2018_2026.ci.1" data-f="pts"></span>). <a href="explorer.html#y=2026&amp;lab=any">See the grants</a>
-<br><span class="note">When we re-checked <span data-v="check_lab_based.drawn_lab"></span> grants with this label, <span id="nheld"></span> didn't hold up, at a similar rate in early and recent years. So the true shares are probably lower than shown.</span></li>
+<br><span class="note">These shares are probably too high. <a href="brief.html#accuracy-lab">See the brief</a>.</span></li>
 </ul>
 <p class="note" style="margin-top:8px">Differences are calculated before rounding.</p>
 
@@ -64,7 +65,6 @@
 <div><dt>Years</dt><dd>Fiscal years <span class="span"></span> (each runs October to September)</dd></div>
 <div><dt>Source</dt><dd><a href="https://reporter.nih.gov/">NIH RePORTER</a>, public grant records</dd></div>
 <div><dt>Date collected</dt><dd>{{COLLECTED}}</dd></div>
-<div><dt>Accuracy check</dt><dd>Each grant was labeled by software using <a href="brief.html#method">written rules</a>, and two people checked a sample of 100 by hand. Our live-animal label matched theirs on <span data-v="check_live_animals.blind"></span> of 100 before disagreements were reviewed, <span data-v="check_live_animals.after"></span> after. <a href="brief.html#accuracy">Details</a></dd></div>
 </dl>
 </aside>
 </div>
@@ -74,10 +74,9 @@
 <p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=9"></script>
+<script src="site.js?v=10"></script>
 <script>
 fillData(D);
-document.getElementById("nheld").textContent = fmt.num(D.check_lab_based.drawn_lab - D.check_lab_based.early.confirmed.k - D.check_lab_based.recent.confirmed.k);
 document.querySelectorAll(".span").forEach(e => e.textContent = `${D.years[0]} to ${D.years[D.years.length - 1]}`);
 document.getElementById("minlink").href = `explorer.html#y=${D.live_animals_range.min_year}&an=yes`;
 shareChart(document.getElementById("chart"), D);

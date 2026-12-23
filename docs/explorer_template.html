@@ -15,13 +15,13 @@
 <meta property="og:url" content="{{SITE}}explorer.html">
 <meta name="twitter:card" content="summary">
 <link rel="preload" href="data/grants_newest.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="in wide"><a class="brand" href="index.html">Biomedical Methods Atlas</a>
 <nav class="main" aria-label="Site"><a href="index.html">Home</a><a href="explorer.html" aria-current="page">Explorer</a><a href="brief.html">Brief</a></nav>
-<button class="theme" type="button" title="Switch between light and dark">Dark theme</button></div></header>
+<button class="theme" type="button" aria-label="Switch theme" title="Switch theme"></button></div></header>
 <div class="indep"><div class="in wide">Independent project, not affiliated with NIH or FDA.</div></div>
 <main id="main" class="in wide page">
 <h1>Search NIH grants by how the research is done</h1>
@@ -29,6 +29,7 @@
 <p class="note">Covers all <span data-v="total_grants" data-f="num"></span> new NIH grants to outside researchers. Labels come from each grant's public summary and can be wrong.</p>
 <form class="xsearch" id="sform" role="search"><label class="sr" for="q">Search by title, university, project number, disease area or method</label>
 <input type="search" id="q" autocomplete="off" spellcheck="false" placeholder="Search by title, university, project number, disease area or method"></form>
+<p class="try" id="try">Try: <a href="#q=Alzheimer%27s">Alzheimer's</a> · <a href="#q=Stanford">Stanford</a> · <a href="#q=breast%20cancer">breast cancer</a> · <a href="#q=organoids">organoids</a> · <a href="#q=zebrafish">zebrafish</a></p>
 <div class="xlayout">
 <aside class="xf" id="xf" aria-label="Filters">
 <div class="fhead"><h2>Filters</h2><button type="button" class="btn2" id="ftoggle" aria-expanded="false" aria-controls="fbody">Filters</button><button type="button" class="linkbtn" id="reset1">Reset</button></div>
@@ -73,7 +74,7 @@
 <p>This is a finished snapshot and will not be updated. <a href="{{REPO}}">Code and data</a>, free to reuse with credit.</p>
 </div></footer>
 <script>window.D = __DATA__;</script>
-<script src="site.js?v=9"></script>
-<script src="explorer.js?v=6"></script>
+<script src="site.js?v=10"></script>
+<script src="explorer.js?v=7"></script>
 </body>
 </html>

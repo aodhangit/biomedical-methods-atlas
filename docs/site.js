@@ -46,7 +46,11 @@ function fillData(D, root = document) {
 (function () {
   const root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)");
   const saved = () => { try { return localStorage.getItem("theme"); } catch (e) { return null; } };
-  const show = () => document.querySelectorAll(".theme").forEach(b => { b.textContent = root.dataset.theme === "dark" ? "Light theme" : "Dark theme"; b.removeAttribute("aria-pressed"); });
+  const SUN = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>';
+  const MOON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+  const show = () => document.querySelectorAll(".theme").forEach(b => { const dark = root.dataset.theme === "dark";
+    const say = dark ? "Switch to light theme" : "Switch to dark theme";
+    b.innerHTML = dark ? SUN : MOON; b.setAttribute("aria-label", say); b.title = say; b.removeAttribute("aria-pressed"); });
   mq.addEventListener("change", () => { if (!saved()) { root.dataset.theme = mq.matches ? "dark" : "light"; show(); } });
   document.addEventListener("click", e => {
     const b = e.target.closest(".theme"); if (!b) return;
