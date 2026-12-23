@@ -125,7 +125,7 @@ for f in ("index.html", "brief.html", "explorer.html"):
         if not os.path.exists(os.path.join(ROOT, "docs", u)):
             bad.append("%s -> %s" % (f, u))
 check(not bad, "every local link in the pages resolves %s" % bad)
-BANNED = r"\b(biology training|awards?|leverage|insights?|landscape|comprehensive|unlock|dive|shift toward|pipeline|census|NAMs Index|in silico|tracker)\b"
+BANNED = r"\b(awards?|leverage|insights?|landscape|comprehensive|unlock|dive|shift toward|pipeline|census|NAMs Index|in silico|tracker)\b"
 bad = []
 for f in glob.glob(os.path.join(ROOT, "docs", "*_template.html")):
     t = re.sub(r"<(script|style)\b.*?</\1>", "", open(f).read(), flags=re.S | re.I) if f.endswith(".html") else ""

@@ -63,7 +63,7 @@ caused it. NIH announced changes to how it weighs animal and human-based researc
 whether they had any effect. Grants that start from July to September plan to use live animals less often in every
 year, so comparing parts of a year can mislead. Lab-grown models follow our written rules (cells from iPSCs count;
 embryonic or adult stem cells don't). Some summaries don't name an animal; then the label may be inferred from the type of
-research described. We count grants, not dollars.
+research described. Some grants labeled as using live animals name only invertebrates such as fruit flies or worms, which our rules don't count: 164 clear cases, and up to 955 if unclear ones are included. Leaving them out changes each year's share by less than 1 point. We count grants, not dollars.
 
 ## Files
 | Path | What it is |
